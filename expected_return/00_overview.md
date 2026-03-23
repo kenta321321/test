@@ -97,8 +97,8 @@ Format: **Tier A verdict / Tier B verdict** for each scenario.
 1. Accessories and Wearables are GO across all 6 scenario/tier combinations — the only two categories with no scenario-level restrictions.
 2. Refurbished Smartphones is GO across all 6 combinations at the scenario level, making it the highest-return fully-green category.
 3. New Smartphones has no GO scenarios at Tier A and only one at Tier B (Aggressive). It is the most restricted category in the matrix.
-4. Laptops are NO-GO for the entire Tier A column and NO-GO at Conservative/Tier B. All viable laptop scenarios are Tier B, Balanced or Aggressive, conditional on B2B channel activation.
-5. Tablets are CONDITIONAL across all 6 combinations — never a primary category recommendation; always a secondary revenue stream.
+4. Laptops are [No-Go] for the entire Tier A column and [No-Go] at Conservative/Tier B. All viable laptop scenarios are Tier B, Balanced or Aggressive, conditional on B2B channel activation.
+5. Tablets are [Cond] across all 6 combinations — never a primary category recommendation; always a secondary revenue stream.
 
 ---
 
@@ -211,7 +211,7 @@ All projected ROI% ranges are weighted averages of component category ROIs at th
 
 - **Wearables TWS earbuds are the highest-margin consumer electronics sub-segment available at Tier A.** AirPods Pro, Sony WF-1000XM5, and Samsung Galaxy Buds deliver 28–43% gross margins with a TikTok-native demo format. A single comparison video can drive a week of sales in 48 hours. The Aggressive/Tier A wearables scenario (IDR 173.2M net on IDR 50M capital; 346.5% ROI; 13.9:1 R/R) reflects the compounding of TWS margin with fast turn — and the identical ROI% in the Aggressive/Tier B scenario confirms scale does not erode percentage returns, only increases absolute IDR profit.
 
-- **Laptops and tablets require experienced operators and specific channel advantages.** Laptops are NO-GO for all Tier A operators and NO-GO at Conservative/Tier B. The 0.79:1 R/R at Conservative/Tier B means a slow-turn laptop operation does not cover its own downside within 12 months. The Balanced/Tier B scenario (1.50:1 R/R) is viable but requires a B2B enterprise pipeline contributing 30–40% of revenue from month 1 — pure consumer marketplace execution is insufficient. Tablets are CONDITIONAL across all six scenarios with no scenario achieving Strong (4:1+) R/R. Both categories are appropriate only as secondary revenue streams for operators who have already established a primary business in accessories or refurbished.
+- **Laptops and tablets require experienced operators and specific channel advantages.** Laptops are [No-Go] for all Tier A operators and [No-Go] at Conservative/Tier B. The 0.79:1 R/R at Conservative/Tier B means a slow-turn laptop operation does not cover its own downside within 12 months. The Balanced/Tier B scenario (1.50:1 R/R) is viable but requires a B2B enterprise pipeline contributing 30–40% of revenue from month 1 — pure consumer marketplace execution is insufficient. Tablets are [Cond] across all six scenarios with no scenario achieving Strong (4:1+) R/R. Both categories are appropriate only as secondary revenue streams for operators who have already established a primary business in accessories or refurbished.
 
 - **Multi-channel execution on Shopee, Tokopedia, and TikTok Shop is not optional — it is the primary competitive moat.** The R/R ratios in this analysis reflect a multi-channel strategy. Single-platform dependence (Shopee only, or Tokopedia only) reduces effective buyer reach by 40–60% and eliminates the TikTok viral flywheel. Platform diversification also reduces algorithmic concentration risk: a single platform policy change, ranking adjustment, or seller account suspension cannot eliminate the entire business. Operators who activate TikTok Shop in the first 60 days consistently outperform those who delay — particularly in accessories and wearables where visual demo content drives organic discovery without additional capital outlay.
 
@@ -223,42 +223,42 @@ All figures sourced from the authoritative scenario models in the individual pro
 
 | Category | Scenario | Starting Capital | 12M Net Profit | ROI% | R/R Ratio | Verdict |
 |---|---|---|---|---|---|---|
-| Accessories | Conservative / Tier A | IDR 20,000,000 | IDR 8,736,000 | 43.7% | 2.9 : 1 | GO |
-| Accessories | Balanced / Tier A | IDR 20,000,000 | IDR 47,700,000 | 238.5% | 15.9 : 1 | GO |
-| Accessories | Aggressive / Tier A | IDR 20,000,000 | IDR 97,140,000 | 485.7% | 32.4 : 1 | GO |
-| Accessories | Conservative / Tier B | IDR 100,000,000 | IDR 46,572,000 | 46.6% | 3.1 : 1 | GO |
-| Accessories | Balanced / Tier B | IDR 100,000,000 | IDR 301,284,000 | 301.3% | 20.1 : 1 | GO |
-| Accessories | Aggressive / Tier B | IDR 100,000,000 | IDR 607,164,000 | 607.2% | 40.5 : 1 | GO |
-| Refurbished Smartphones | Conservative / Tier A | IDR 20,000,000 | IDR 33,120,000 | 165.6% | 4.7 : 1 | GO |
-| Refurbished Smartphones | Balanced / Tier A | IDR 20,000,000 | IDR 65,448,000 | 327.2% | 9.3 : 1 | GO |
-| Refurbished Smartphones | Aggressive / Tier A | IDR 20,000,000 | IDR 113,004,000 | 565.0% | 16.1 : 1 | GO |
-| Refurbished Smartphones | Conservative / Tier B | IDR 150,000,000 | IDR 265,404,000 | 176.9% | 5.1 : 1 | GO |
-| Refurbished Smartphones | Balanced / Tier B | IDR 150,000,000 | IDR 523,668,000 | 349.1% | 10.0 : 1 | GO |
-| Refurbished Smartphones | Aggressive / Tier B | IDR 150,000,000 | IDR 904,056,000 | 602.7% | 17.2 : 1 | GO |
-| New Smartphones | Conservative / Tier A | IDR 20,000,000 | IDR 1,752,000 | 8.8% | 0.22 : 1 | NO-GO |
-| New Smartphones | Balanced / Tier A | IDR 35,000,000 | IDR 8,640,000 | 24.7% | 0.62 : 1 | CONDITIONAL |
-| New Smartphones | Aggressive / Tier A | IDR 60,000,000 | IDR 29,244,000 | 48.7% | 1.22 : 1 | CONDITIONAL |
-| New Smartphones | Conservative / Tier B | IDR 120,000,000 | IDR 10,476,000 | 8.7% | 0.22 : 1 | NO-GO |
-| New Smartphones | Balanced / Tier B | IDR 200,000,000 | IDR 46,080,000 | 23.0% | 0.58 : 1 | CONDITIONAL |
-| New Smartphones | Aggressive / Tier B | IDR 350,000,000 | IDR 162,720,000 | 46.5% | 1.16 : 1 | GO |
-| Wearables | Conservative / Tier A | IDR 20,000,000 | IDR 12,912,000 | 64.6% | 2.6 : 1 | GO |
-| Wearables | Balanced / Tier A | IDR 30,000,000 | IDR 47,916,000 | 159.7% | 6.4 : 1 | GO |
-| Wearables | Aggressive / Tier A | IDR 50,000,000 | IDR 173,244,000 | 346.5% | 13.9 : 1 | GO |
-| Wearables | Conservative / Tier B | IDR 100,000,000 | IDR 64,555,200 | 64.6% | 2.6 : 1 | GO |
-| Wearables | Balanced / Tier B | IDR 160,000,000 | IDR 255,552,000 | 159.7% | 6.4 : 1 | GO |
-| Wearables | Aggressive / Tier B | IDR 250,000,000 | IDR 866,208,000 | 346.5% | 13.9 : 1 | GO |
-| Laptops / AI PC | Conservative / Tier A | — | *Not modeled* | — | — | NO-GO |
-| Laptops / AI PC | Balanced / Tier A | — | *Not modeled* | — | — | NO-GO |
-| Laptops / AI PC | Aggressive / Tier A | — | *Not modeled* | — | — | NO-GO |
-| Laptops / AI PC | Conservative / Tier B | IDR 150,000,000 | IDR 53,196,000 | 35.5% | 0.79 : 1 | NO-GO |
-| Laptops / AI PC | Balanced / Tier B | IDR 250,000,000 | IDR 168,432,000 | 67.4% | 1.50 : 1 | CONDITIONAL GO |
-| Laptops / AI PC | Aggressive / Tier B | IDR 400,000,000 | IDR 428,196,000 | 107.0% | 2.38 : 1 | CONDITIONAL GO |
-| Tablets | Conservative / Tier A | IDR 25,000,000 | IDR 5,052,000 | 20.2% | 0.58 : 1 | CONDITIONAL |
-| Tablets | Balanced / Tier A | IDR 40,000,000 | IDR 16,824,000 | 42.1% | 1.20 : 1 | CONDITIONAL |
-| Tablets | Aggressive / Tier A | IDR 65,000,000 | IDR 49,032,000 | 75.4% | 2.16 : 1 | CONDITIONAL |
-| Tablets | Conservative / Tier B | IDR 100,000,000 | IDR 23,568,000 | 23.6% | 0.67 : 1 | CONDITIONAL |
-| Tablets | Balanced / Tier B | IDR 160,000,000 | IDR 77,412,000 | 48.4% | 1.38 : 1 | CONDITIONAL |
-| Tablets | Aggressive / Tier B | IDR 280,000,000 | IDR 228,816,000 | 81.7% | 2.33 : 1 | CONDITIONAL |
+| Accessories | Conservative / Tier A | IDR 20,000,000 | IDR 8,736,000 | 43.7% | 2.9 : 1 | [Go] |
+| Accessories | Balanced / Tier A | IDR 20,000,000 | IDR 47,700,000 | 238.5% | 15.9 : 1 | [Go] |
+| Accessories | Aggressive / Tier A | IDR 20,000,000 | IDR 97,140,000 | 485.7% | 32.4 : 1 | [Go] |
+| Accessories | Conservative / Tier B | IDR 100,000,000 | IDR 46,572,000 | 46.6% | 3.1 : 1 | [Go] |
+| Accessories | Balanced / Tier B | IDR 100,000,000 | IDR 301,284,000 | 301.3% | 20.1 : 1 | [Go] |
+| Accessories | Aggressive / Tier B | IDR 100,000,000 | IDR 607,164,000 | 607.2% | 40.5 : 1 | [Go] |
+| Refurbished Smartphones | Conservative / Tier A | IDR 20,000,000 | IDR 33,120,000 | 165.6% | 4.7 : 1 | [Go] |
+| Refurbished Smartphones | Balanced / Tier A | IDR 20,000,000 | IDR 65,448,000 | 327.2% | 9.3 : 1 | [Go] |
+| Refurbished Smartphones | Aggressive / Tier A | IDR 20,000,000 | IDR 113,004,000 | 565.0% | 16.1 : 1 | [Go] |
+| Refurbished Smartphones | Conservative / Tier B | IDR 150,000,000 | IDR 265,404,000 | 176.9% | 5.1 : 1 | [Go] |
+| Refurbished Smartphones | Balanced / Tier B | IDR 150,000,000 | IDR 523,668,000 | 349.1% | 10.0 : 1 | [Go] |
+| Refurbished Smartphones | Aggressive / Tier B | IDR 150,000,000 | IDR 904,056,000 | 602.7% | 17.2 : 1 | [Go] |
+| New Smartphones | Conservative / Tier A | IDR 20,000,000 | IDR 1,752,000 | 8.8% | 0.22 : 1 | [No-Go] |
+| New Smartphones | Balanced / Tier A | IDR 35,000,000 | IDR 8,640,000 | 24.7% | 0.62 : 1 | [Cond] |
+| New Smartphones | Aggressive / Tier A | IDR 60,000,000 | IDR 29,244,000 | 48.7% | 1.22 : 1 | [Cond] |
+| New Smartphones | Conservative / Tier B | IDR 120,000,000 | IDR 10,476,000 | 8.7% | 0.22 : 1 | [No-Go] |
+| New Smartphones | Balanced / Tier B | IDR 200,000,000 | IDR 46,080,000 | 23.0% | 0.58 : 1 | [Cond] |
+| New Smartphones | Aggressive / Tier B | IDR 350,000,000 | IDR 162,720,000 | 46.5% | 1.16 : 1 | [Go] |
+| Wearables | Conservative / Tier A | IDR 20,000,000 | IDR 12,912,000 | 64.6% | 2.6 : 1 | [Go] |
+| Wearables | Balanced / Tier A | IDR 30,000,000 | IDR 47,916,000 | 159.7% | 6.4 : 1 | [Go] |
+| Wearables | Aggressive / Tier A | IDR 50,000,000 | IDR 173,244,000 | 346.5% | 13.9 : 1 | [Go] |
+| Wearables | Conservative / Tier B | IDR 100,000,000 | IDR 64,555,200 | 64.6% | 2.6 : 1 | [Go] |
+| Wearables | Balanced / Tier B | IDR 160,000,000 | IDR 255,552,000 | 159.7% | 6.4 : 1 | [Go] |
+| Wearables | Aggressive / Tier B | IDR 250,000,000 | IDR 866,208,000 | 346.5% | 13.9 : 1 | [Go] |
+| Laptops / AI PC | Conservative / Tier A | — | *Not modeled* | — | — | [No-Go] |
+| Laptops / AI PC | Balanced / Tier A | — | *Not modeled* | — | — | [No-Go] |
+| Laptops / AI PC | Aggressive / Tier A | — | *Not modeled* | — | — | [No-Go] |
+| Laptops / AI PC | Conservative / Tier B | IDR 150,000,000 | IDR 53,196,000 | 35.5% | 0.79 : 1 | [No-Go] |
+| Laptops / AI PC | Balanced / Tier B | IDR 250,000,000 | IDR 168,432,000 | 67.4% | 1.50 : 1 | [Cond] |
+| Laptops / AI PC | Aggressive / Tier B | IDR 400,000,000 | IDR 428,196,000 | 107.0% | 2.38 : 1 | [Cond] |
+| Tablets | Conservative / Tier A | IDR 25,000,000 | IDR 5,052,000 | 20.2% | 0.58 : 1 | [Cond] |
+| Tablets | Balanced / Tier A | IDR 40,000,000 | IDR 16,824,000 | 42.1% | 1.20 : 1 | [Cond] |
+| Tablets | Aggressive / Tier A | IDR 65,000,000 | IDR 49,032,000 | 75.4% | 2.16 : 1 | [Cond] |
+| Tablets | Conservative / Tier B | IDR 100,000,000 | IDR 23,568,000 | 23.6% | 0.67 : 1 | [Cond] |
+| Tablets | Balanced / Tier B | IDR 160,000,000 | IDR 77,412,000 | 48.4% | 1.38 : 1 | [Cond] |
+| Tablets | Aggressive / Tier B | IDR 280,000,000 | IDR 228,816,000 | 81.7% | 2.33 : 1 | [Cond] |
 
 ---
 
