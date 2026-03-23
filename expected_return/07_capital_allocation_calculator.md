@@ -96,7 +96,7 @@ Rationale: Two-category concentration on the highest Aggressive ROI rates availa
 | Risk Profile | Allocation | 12M Gross (IDR) | 12M Net (IDR) | ROI% |
 |---|---|---|---|---|
 | Conservative | 50% Refurbished + 50% Accessories | 8,050,000 | 5,232,500 | 104.7% |
-| Balanced | 40% Refurbished + 35% Accessories + 25% Wearables | 14,588,000 | 9,482,000 | 189.6% |
+| Balanced | 40% Refurbished + 35% Accessories + 25% Wearables | 19,560,000 | 12,714,000 | 254.3% |
 | Aggressive | 60% Refurbished + 40% Wearables (TWS-heavy) | 36,738,000 | 23,880,000 | 477.6% |
 
 **Notes:** At IDR 5M, Conservative is a tight deployment — IDR 2.5M each into Refurbished and Accessories. Refurbished IDR 2.5M is below the IDR 15M minimum viable floor; treat this as a **learning-only entry** into the Refurbished category (1 low-cost Samsung A-series Grade B unit). Accessories IDR 2.5M is also below the IDR 3M floor for full SKU coverage; limit to 2 SKUs (cases + cables). Aggressive ROI% of 477.6% at this scale reflects the category's modeled rate but requires near-perfect sourcing execution with very limited inventory depth — treat as indicative, not guaranteed.
@@ -108,7 +108,7 @@ Rationale: Two-category concentration on the highest Aggressive ROI rates availa
 | Risk Profile | Allocation | 12M Gross (IDR) | 12M Net (IDR) | ROI% |
 |---|---|---|---|---|
 | Conservative | 50% Refurbished + 50% Accessories | 16,100,000 | 10,465,000 | 104.7% |
-| Balanced | 40% Refurbished + 35% Accessories + 25% Wearables | 29,175,000 | 18,964,000 | 189.6% |
+| Balanced | 40% Refurbished + 35% Accessories + 25% Wearables | 39,120,000 | 25,428,000 | 254.3% |
 | Aggressive | 60% Refurbished + 40% Wearables (TWS-heavy) | 73,477,000 | 47,760,000 | 477.6% |
 
 **Notes:** At IDR 10M, Conservative deploys IDR 5M each into Refurbished and Accessories — both now above minimum viable floors. Refurbished IDR 5M (below IDR 15M ideal) supports 1–2 Samsung A-series Grade B units. Accessories IDR 5M supports 3–4 SKUs. Balanced adds IDR 2.5M to Wearables — below the IDR 10M Wearables floor; consider skipping Wearables at this capital level and shifting weight: 50% Refurb + 50% Accessories until IDR 20M+. Aggressive IDR 4M to Wearables is workable for a focused TWS-only entry (1–2 mid-range earbuds units).
@@ -120,7 +120,7 @@ Rationale: Two-category concentration on the highest Aggressive ROI rates availa
 | Risk Profile | Allocation | 12M Gross (IDR) | 12M Net (IDR) | ROI% |
 |---|---|---|---|---|
 | Conservative | 50% Refurbished + 50% Accessories | 40,250,000 | 26,163,000 | 104.7% |
-| Balanced | 40% Refurbished + 35% Accessories + 25% Wearables | 72,938,000 | 47,410,000 | 189.6% |
+| Balanced | 40% Refurbished + 35% Accessories + 25% Wearables | 97,800,000 | 63,570,000 | 254.3% |
 | Aggressive | 60% Refurbished + 40% Wearables (TWS-heavy) | 183,692,000 | 119,400,000 | 477.6% |
 
 **Notes:** IDR 25M is the first breakpoint where all three profiles become fully operationally viable. Conservative: IDR 12.5M each → Refurbished supports a 2-brand portfolio (Samsung A + 1 iPhone); Accessories supports all 6 sub-categories at starter depth. Balanced: IDR 10M Refurb + IDR 8.75M Accessories + IDR 6.25M Wearables — all above minimum floors. Aggressive: IDR 15M Refurb (minimum viable) + IDR 10M Wearables (minimum viable, TWS-only focus). This is the recommended **first real entry breakpoint** for the Aggressive profile.
@@ -132,7 +132,7 @@ Rationale: Two-category concentration on the highest Aggressive ROI rates availa
 | Risk Profile | Allocation | 12M Gross (IDR) | 12M Net (IDR) | ROI% |
 |---|---|---|---|---|
 | Conservative | 50% Refurbished + 50% Accessories | 80,500,000 | 52,325,000 | 104.7% |
-| Balanced | 40% Refurbished + 35% Accessories + 25% Wearables | 145,877,000 | 94,820,000 | 189.6% |
+| Balanced | 40% Refurbished + 35% Accessories + 25% Wearables | 195,600,000 | 127,140,000 | 254.3% |
 | Aggressive | 60% Refurbished + 40% Wearables (TWS-heavy) | 367,385,000 | 238,800,000 | 477.6% |
 
 **Notes:** At IDR 50M, the Balanced profile hits a comfortable operational depth: IDR 20M Refurbished (multi-brand portfolio including 1–2 iPhones), IDR 17.5M Accessories (full 6-sub-category range with import-grade COGS on key SKUs), IDR 12.5M Wearables (TWS earbuds + fitness trackers). The Aggressive profile at IDR 50M closely mirrors the Scenario 3 Wearables anchors (modeled at IDR 50M). Tablets and Smartphones New remain excluded from all three profiles at this breakpoint — their R/R ratios at Tier A Conservative (<1:1) and even Balanced (1.2:1 for tablets, 0.62:1 for smartphones) do not justify inclusion when Refurbished and Accessories are available.
@@ -144,7 +144,7 @@ Rationale: Two-category concentration on the highest Aggressive ROI rates availa
 | Risk Profile | Allocation | 12M Gross (IDR) | 12M Net (IDR) | ROI% |
 |---|---|---|---|---|
 | Conservative | 50% Refurbished + 50% Accessories | 128,800,000 | 83,720,000 | 104.7% |
-| Balanced | 40% Refurbished + 35% Accessories + 25% Wearables | 233,403,000 | 151,712,000 | 189.6% |
+| Balanced | 40% Refurbished + 35% Accessories + 25% Wearables | 312,960,000 | 203,424,000 | 254.3% |
 | Aggressive | 60% Refurbished + 40% Wearables (TWS-heavy) | 587,815,000 | 382,080,000 | 477.6% |
 
 > **Tier A/B Transition Note:** IDR 80M is the ceiling of Tier A and the floor of Tier B. The projections above use Tier A ROI rates, which are appropriate because the per-category allocation at this breakpoint (e.g., IDR 40M into Refurbished, IDR 32M into Accessories) remains within the range of the Tier A modeled scenarios. However, **operators with IDR 80M should seriously evaluate Tier B strategies**: deploying IDR 80M as the entry into the IDR 100M Tier B Conservative allocation (by sourcing the remaining IDR 20M through reinvested early profits or a small external injection) unlocks higher-R/R category access including the Tier B Refurbished rates (176.9% vs 165.6% Conservative). At IDR 80M, you are at the optimal threshold to begin planning the Tier B transition rather than extending Tier A tactics.
