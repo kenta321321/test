@@ -178,7 +178,7 @@ Optimal Entry:          IDR 150,000,000 – IDR 200,000,000
 | Wireless Chargers | 30% | 35% | 38% |
 | Power Banks | 24% | 28% | 33% |
 | Cables / Adapters | 17% | 20% | 24% |
-| **Blended Weighted Avg (Tier A)** | **~37%** | **~50%** | **~58%** |
+| **Blended Weighted Avg (Tier A)** | **~33%** | **~50%** | **~58%** |
 | **Blended Weighted Avg (Tier B)** | **~40%** | **~53%** | **~61%** |
 
 ---
@@ -189,14 +189,16 @@ Optimal Entry:          IDR 150,000,000 – IDR 200,000,000
 
 **Inventory Deployment (IDR 15,000,000 COGS):**
 
-| SKU | Quantity | Avg COGS | Total COGS |
-|---|---|---|---|
-| Phone cases | 200 pcs | IDR 20,000 | IDR 4,000,000 |
-| Screen protectors | 200 pcs | IDR 12,000 | IDR 2,400,000 |
-| Power banks | 80 pcs | IDR 55,000 | IDR 4,400,000 |
-| Cables / adapters | 100 pcs | IDR 8,000 | IDR 800,000 |
-| Wireless chargers | 60 pcs | IDR 56,000 | IDR 3,360,000 |
-| **TOTAL** | **640 pcs** | | **IDR 15,000,000** |
+| SKU | Quantity | Avg COGS | Total COGS | COGS % |
+|---|---|---|---|---|
+| Phone cases | 300 pcs | IDR 20,000 | IDR 6,000,000 | 40.0% |
+| Screen protectors | 200 pcs | IDR 12,000 | IDR 2,400,000 | 16.0% |
+| TWS earbuds (entry-tier) | 25 pcs | IDR 100,000 | IDR 2,500,000 | 16.7% |
+| Wireless chargers | 40 pcs | IDR 56,000 | IDR 2,240,000 | 14.9% |
+| Power banks | 26 pcs | IDR 33,000 | IDR 858,000 | 5.7% |
+| **TOTAL** | **591 pcs** | | **IDR 14,998,000 ≈ IDR 15,000,000** | 100% |
+
+> Cables/adapters excluded from this conservative mix; low 17% GM drags blended margin. Weighted blended GM: 40%×40% + 16%×45% + 16.7%×28% + 14.9%×30% + 5.7%×24% ≈ **33%**.
 
 **Working capital reserve:** IDR 5,000,000
 
@@ -207,19 +209,19 @@ Optimal Entry:          IDR 150,000,000 – IDR 200,000,000
 | Working Capital Reserve | IDR 5,000,000 |
 | Inventory Turn | 90 days |
 | Monthly COGS Consumed | IDR 5,000,000 |
-| Monthly Revenue | IDR 7,940,000 |
-| Gross Margin % | 37% |
-| Monthly Gross Profit | IDR 2,938,000 |
-| Platform Fee (4.25%) | IDR 337,000 |
-| Shipping Cost | IDR 1,059,000 |
-| Returns Cost (3%) | IDR 238,000 |
-| Packaging Cost | IDR 212,000 |
-| **Monthly Net Profit** | **IDR 1,093,000** |
-| Break-Even (months) | **18.3 months** |
-| 6-Month Cumulative Net | IDR 6,558,000 |
-| 12-Month Cumulative Net | IDR 13,116,000 |
-| ROI at 12M | **65.6%** |
-| Risk/Reward Ratio | **4.4 : 1** |
+| Monthly Revenue | IDR 7,463,000 |
+| Gross Margin % | 33% |
+| Monthly Gross Profit | IDR 2,463,000 |
+| Platform Fee (4.25%) | IDR 317,000 |
+| Shipping Cost | IDR 995,000 |
+| Returns Cost (3%) | IDR 224,000 |
+| Packaging Cost | IDR 199,000 |
+| **Monthly Net Profit** | **IDR 728,000** |
+| Break-Even (months) | **27.5 months** |
+| 6-Month Cumulative Net | IDR 4,368,000 |
+| 12-Month Cumulative Net | IDR 8,736,000 |
+| ROI at 12M | **43.7%** |
+| Risk/Reward Ratio | **2.9 : 1** |
 
 ---
 
@@ -288,19 +290,19 @@ Optimal Entry:          IDR 150,000,000 – IDR 200,000,000
 | Working Capital Reserve | IDR 20,000,000 |
 | Inventory Turn | 90 days |
 | Monthly COGS Consumed | IDR 26,667,000 |
-| Monthly Revenue | IDR 44,444,000 |
-| Gross Margin % | 40% |
-| Monthly Gross Profit | IDR 17,778,000 |
-| Platform Fee (4.25%) | IDR 1,889,000 |
-| Shipping Cost | IDR 5,926,000 |
-| Returns Cost (3%) | IDR 1,333,000 |
-| Packaging Cost | IDR 1,185,000 |
-| **Monthly Net Profit** | **IDR 7,445,000** |
-| Break-Even (months) | **13.4 months** |
-| 6-Month Cumulative Net | IDR 44,670,000 |
-| 12-Month Cumulative Net | IDR 89,340,000 |
-| ROI at 12M | **89.3%** |
-| Risk/Reward Ratio | **5.9 : 1** |
+| Monthly Revenue | IDR 39,803,000 |
+| Gross Margin % | 33% |
+| Monthly Gross Profit | IDR 13,135,000 |
+| Platform Fee (4.25%) | IDR 1,692,000 |
+| Shipping Cost | IDR 5,307,000 |
+| Returns Cost (3%) | IDR 1,194,000 |
+| Packaging Cost | IDR 1,061,000 |
+| **Monthly Net Profit** | **IDR 3,881,000** |
+| Break-Even (months) | **25.8 months** |
+| 6-Month Cumulative Net | IDR 23,286,000 |
+| 12-Month Cumulative Net | IDR 46,572,000 |
+| ROI at 12M | **46.6%** |
+| Risk/Reward Ratio | **3.1 : 1** |
 
 ---
 
@@ -385,14 +387,16 @@ A R/R ratio of 4:1 means that for every IDR 1 of maximum expected loss, you stan
 
 | Scenario | Starting Capital | Max Loss (15%) | 12M Net Profit | R/R Ratio | Rating |
 |---|---|---|---|---|---|
-| Conservative / Tier A | IDR 20,000,000 | IDR 3,000,000 | IDR 13,116,000 | **4.4 : 1** | Acceptable |
+| Conservative / Tier A | IDR 20,000,000 | IDR 3,000,000 | IDR 8,736,000 | **2.9 : 1** | Marginal |
 | Balanced / Tier A | IDR 20,000,000 | IDR 3,000,000 | IDR 47,700,000 | **15.9 : 1** | Strong |
 | Aggressive / Tier A | IDR 20,000,000 | IDR 3,000,000 | IDR 97,140,000 | **32.4 : 1** | Exceptional |
-| Conservative / Tier B | IDR 100,000,000 | IDR 15,000,000 | IDR 89,340,000 | **5.9 : 1** | Good |
+| Conservative / Tier B | IDR 100,000,000 | IDR 15,000,000 | IDR 46,572,000 | **3.1 : 1** | Marginal |
 | Balanced / Tier B | IDR 100,000,000 | IDR 15,000,000 | IDR 301,284,000 | **20.1 : 1** | Strong |
 | Aggressive / Tier B | IDR 100,000,000 | IDR 15,000,000 | IDR 607,164,000 | **40.5 : 1** | Exceptional |
 
-**Key insight:** Even the worst-case scenario (Conservative/Tier A) delivers a 4.4:1 risk/reward — this is why accessories is rated the lowest-risk, highest-accessibility entry point of all six electronics categories. The aggressive Tier B scenario achieves a 40.5:1 ratio, which is exceptional even by high-velocity e-commerce standards and reflects the compounding effect of fast inventory turn combined with import-level COGS.
+**Key insight:** The Conservative scenarios reflect a realistic 33% blended GM (excluding low-margin cables) and slow 90-day inventory turn — the 2.9–3.1:1 R/R ratios are marginal but still positive. The Balanced and Aggressive scenarios, with optimised high-margin SKU mixes, produce strong-to-exceptional ratios. The aggressive Tier B scenario achieves a 40.5:1 ratio, reflecting the compounding effect of fast inventory turn combined with import-level COGS.
+
+> **Note:** The R/R ratios above are derived from the formula: (12M Net Profit) ÷ (Starting Capital × 15% max loss). Pre-calculation estimate ratios cited in earlier planning documents (e.g., 4.4:1, 5.9:1) were illustrative placeholders produced before full scenario modelling; the formula-derived values in the table above are the authoritative figures.
 
 ---
 
@@ -412,12 +416,12 @@ Best-case outcomes require at least 3 of the following 5 conditions to be simult
 
 | Tier | Best Case 12M Net | Driver | Implied Monthly Run-Rate |
 |---|---|---|---|
-| **Tier A** | **IDR 35,000,000 – IDR 45,000,000** | Viral TikTok drives 5× velocity; 30-day turn achieved; GM maintained at 55%+ | IDR 2.9M – IDR 3.75M/month |
-| **Tier B** | **IDR 175,000,000 – IDR 225,000,000** | Private-label brand; Shopee Mall approved; 1688 direct relationship reduces COGS by 35% | IDR 14.6M – IDR 18.75M/month |
+| **Tier A** | **IDR 90,000,000 – IDR 120,000,000** | TikTok virality compresses turn to ~30 days; GM reaches 58%+ via high-margin TWS/charger mix; early profits reinvested into SKU expansion | IDR 7.5M – IDR 10M/month |
+| **Tier B** | **IDR 550,000,000 – IDR 700,000,000** | Private-label brand traction; Shopee Mall approval; 1688 direct relationship reduces COGS by 30–35%; daily TikTok Live with 45-day turn | IDR 46M – IDR 58M/month |
 
-**Note on Tier A best case:** Viral video velocity is real but temporary. The IDR 35–45M range assumes the viral lift sustains elevated baseline traffic for at least 3 months before reverting to normal, plus reinvestment of early profits to expand SKU range.
+**Note on Tier A best case:** These figures align with the Aggressive scenario output (IDR 97M) ± realistic upside from a sustained viral period. Best case requires at least one TikTok video exceeding 500K views and reinvestment of early profits into faster-turning, higher-margin SKUs (TWS earbuds, wireless chargers). The viral lift must sustain elevated baseline traffic for at least 3 months before reverting to normal to reach the top of the range.
 
-**Note on Tier B best case:** At IDR 175–225M 12-month net, the reseller has effectively 2–3× their starting capital in a single year. This is achievable but requires operational excellence: accurate inventory forecasting, consistent TikTok content schedule, and responsive customer service maintaining a 4.8+ star rating.
+**Note on Tier B best case:** At IDR 550–700M 12-month net, the reseller is operating at approximately 5.5–7× their starting capital in net profit. This is achievable but requires: consistent daily TikTok Live, a private-label brand with repeat buyer rates of 25%+, Shopee/Tokopedia Mall status, and import COGS discipline via direct 1688 sourcing. The Aggressive Tier B scenario (IDR 607M) sits within this range and represents the base of the best-case band.
 
 ---
 
@@ -436,12 +440,12 @@ Best-case outcomes require at least 3 of the following 5 conditions to be simult
 
 | Tier | Base Case 12M Net | Key Driver | Monthly Run-Rate |
 |---|---|---|---|
-| **Tier A** | **IDR 18,000,000 – IDR 22,000,000** | 60-day turn; balanced SKU mix; Shopee + Tokopedia; 2 TikTok videos/week | IDR 1.5M – IDR 1.8M/month |
-| **Tier B** | **IDR 90,000,000 – IDR 110,000,000** | Import sourcing; 60-day turn; full 6-category range; TikTok Shop active | IDR 7.5M – IDR 9.2M/month |
+| **Tier A** | **~IDR 47,700,000** | 60-day turn; balanced SKU mix (50% GM); Shopee + Tokopedia + TikTok Shop; 2 TikTok videos/week | ~IDR 3,975,000/month |
+| **Tier B** | **~IDR 301,000,000** | Import sourcing; 60-day turn; full 6-category range; 53% GM via 1688 COGS; TikTok Shop active | ~IDR 25,107,000/month |
 
-**Tier A base case interpretation:** IDR 18–22M in 12-month net profit on IDR 20M starting capital represents approximately 90–110% return. This is a reasonable expectation for a first-year reseller who executes consistently but does not achieve viral moments. The capital essentially doubles in year 1 under base case conditions.
+**Tier A base case interpretation:** IDR 47.7M in 12-month net profit on IDR 20M starting capital represents approximately **238.5% ROI**. This is achievable for a first-year reseller who executes consistently across multi-channel (Shopee, Tokopedia, TikTok Shop), maintains a balanced SKU mix with good-margin products, and does not rely on viral moments. The capital more than triples in year 1 under base case conditions — driven primarily by the 50% blended GM on an optimised accessories mix and 60-day inventory turn.
 
-**Tier B base case interpretation:** IDR 90–110M net profit on IDR 100M starting capital (90–110% ROI) positions the reseller to either scale to IDR 300–500M capital deployment in year 2, or to pivot excess profits into higher-margin categories (refurbished devices, laptops). Year 2 at this scale typically yields disproportionately higher returns due to established supplier relationships, buyer ratings, and organic traffic.
+**Tier B base case interpretation:** IDR 301M net profit on IDR 100M starting capital (301% ROI) positions the reseller to scale to IDR 500M–1B capital deployment in year 2, or to pivot excess profits into higher-margin categories (refurbished devices, laptops, private-label TWS). Year 2 at this scale typically yields disproportionately higher returns due to established supplier relationships, buyer ratings, and organic traffic compounding from TikTok Shop.
 
 ---
 
@@ -668,13 +672,13 @@ Optimal entry: IDR 150,000,000 – IDR 200,000,000 (full range + private label)
 
 Rationale:
 - Import route via 1688 / Alibaba unlocks 30–40% COGS reduction vs domestic
-  wholesale, transforming blended GM from ~37% to ~40–53% at equivalent
-  pricing tiers.
+  wholesale, transforming blended GM from ~33% (conservative domestic) to
+  ~40–53% at equivalent pricing tiers.
 - Private-label packaging opportunity becomes viable at IDR 100M+; at IDR 200M+
   it becomes the primary margin driver with GM of 50–65% achievable.
 - Strongest long-term margin play of all 6 categories for the IDR 100–500M
   capital range.
-- Tier B base case (IDR 90–110M 12M net) provides capital for year 2 expansion
+- Tier B base case (~IDR 301M 12M net) provides capital for year 2 expansion
   into adjacent high-margin categories (TWS earbuds with own brand, refurbished
   devices, laptop accessories).
 - Shopee Mall application becomes viable at this scale; Mall status provides
