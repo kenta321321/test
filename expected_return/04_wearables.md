@@ -312,7 +312,7 @@ Optimal Entry:          IDR 160,000,000 – IDR 250,000,000
 | ROI at 12M | **346.5%** |
 | Risk/Reward Ratio | **13.9 : 1** |
 
-> Units/month derivation: Avg COGS/unit = IDR 700,000 × 0.63 = IDR 441,000. Units in inventory = 50,000,000 ÷ 441,000 = 113.4. Monthly units sold = 113.4 ÷ (45 ÷ 30) = 75.6 units/month, rounded to 76.
+> Units/month derivation: Avg COGS/unit = IDR 700,000 × 0.63 = IDR 441,000. Units in inventory = 50,000,000 ÷ 441,000 = 113.4. Monthly units sold = 113.4 ÷ (45 ÷ 30) = 75.6 units/month.
 
 ---
 
@@ -343,11 +343,11 @@ Optimal Entry:          IDR 160,000,000 – IDR 250,000,000
 | Platform Fee (4.25%) | IDR 1,793,000 |
 | Shipping Cost (35.2 units/month × IDR 10,000) | IDR 352,000 |
 | Returns Cost (3%) | IDR 1,266,000 |
-| Packaging Cost (35 units/month × IDR 2,000) | IDR 70,000 |
-| **Monthly Net Profit** | **IDR 5,380,000** |
+| Packaging Cost (35.2 units/month × IDR 2,000) | IDR 70,400 |
+| **Monthly Net Profit** | **IDR 5,379,600** |
 | Break-Even (months) | **18.6 months** |
-| 6-Month Cumulative Net | IDR 32,280,000 |
-| 12-Month Cumulative Net | IDR 64,560,000 |
+| 6-Month Cumulative Net | IDR 32,277,600 |
+| 12-Month Cumulative Net | IDR 64,555,200 |
 | ROI at 12M | **64.6%** |
 | Risk/Reward Ratio | **2.6 : 1** |
 
@@ -392,7 +392,7 @@ Optimal Entry:          IDR 160,000,000 – IDR 250,000,000
 | ROI at 12M | **159.7%** |
 | Risk/Reward Ratio | **6.4 : 1** |
 
-> Units/month derivation: Avg COGS/unit = IDR 900,000 × 0.72 = IDR 648,000. Units in inventory = 160,000,000 ÷ 648,000 = 246.9. Monthly units sold = 246.9 ÷ (60 ÷ 30) = 123.5 units/month, rounded to 124.
+> Units/month derivation: Avg COGS/unit = IDR 900,000 × 0.72 = IDR 648,000. Units in inventory = 160,000,000 ÷ 648,000 = 246.9. Monthly units sold = 246.9 ÷ (60 ÷ 30) = 123.5 units/month.
 
 ---
 
@@ -479,7 +479,7 @@ Rationale for 25% max loss (wearables):
 | Conservative / Tier A | IDR 20,000,000 | IDR 5,000,000 | IDR 12,912,000 | **2.6 : 1** | Marginal |
 | Balanced / Tier A | IDR 30,000,000 | IDR 7,500,000 | IDR 47,916,000 | **6.4 : 1** | Strong |
 | Aggressive / Tier A | IDR 50,000,000 | IDR 12,500,000 | IDR 173,244,000 | **13.9 : 1** | Exceptional |
-| Conservative / Tier B | IDR 100,000,000 | IDR 25,000,000 | IDR 64,560,000 | **2.6 : 1** | Marginal |
+| Conservative / Tier B | IDR 100,000,000 | IDR 25,000,000 | IDR 64,555,200 | **2.6 : 1** | Marginal |
 | Balanced / Tier B | IDR 160,000,000 | IDR 40,000,000 | IDR 255,552,000 | **6.4 : 1** | Strong |
 | Aggressive / Tier B | IDR 250,000,000 | IDR 62,500,000 | IDR 866,208,000 | **13.9 : 1** | Exceptional |
 
