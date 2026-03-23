@@ -89,7 +89,7 @@ This margin is achievable because:
 
 ### Tier A — IDR 8M to IDR 20M Entry
 
-**[GO]**
+**[Go]**
 
 ```
 Minimum Viable Entry:   IDR 8,000,000
@@ -117,13 +117,17 @@ Optimal Entry:          IDR 15,000,000 – IDR 20,000,000
 | **Glodok Second-Hand Wholesale (Jakarta)** | Multiple units same day | Requires Jakarta proximity; mixed grade; price negotiable |
 | **Tokopedia Trade-in Offers** | Samsung and Xiaomi trade-in flows | Convenient; competitive pricing; occasional Grade A availability |
 
+**Minimum SKU count (Tier A):** Start with a minimum of **2–3 SKUs** (2 brands/models is sufficient). Example: Samsung Galaxy A-series (volume driver) + iPhone 13 Grade B (margin driver). Adding a third model (e.g. Xiaomi) in month 2 diversifies sourcing risk without overcomplicating inventory management at this capital level.
+
+**Note on Tier A sourcing channels:** In addition to OLX, Facebook Marketplace, and pawn shops listed above, **Tokopedia Grosir** is a valid sourcing channel for Tier A — it aggregates individual and semi-wholesale sellers of used and refurbished phones at competitive prices, with buyer protection, and is accessible without Jakarta proximity.
+
 **Key Tier A risk:** Every unit must be physically inspected before purchase or sourced from a trusted repeat seller. Remote purchase of refurbished phones without inspection carries high risk of receiving locked, water-damaged, or misrepresented-grade units. Build a sourcing checklist: call quality, charging port, Face ID / fingerprint sensor, IMEI blacklist check (use imei.info), battery health (Settings > Battery > Battery Health on iOS; AccuBattery on Android).
 
 ---
 
 ### Tier B — IDR 80M to IDR 150M Entry
 
-**[GO]**
+**[Go]**
 
 ```
 Minimum Viable Entry:   IDR 80,000,000
@@ -154,6 +158,10 @@ Optimal Entry:          IDR 150,000,000+
 | **Corporate Trade-in Batches** | Mixed brands; bulk | Contact IT asset management firms; consistent Grade B quality |
 | **Bulk Import: Japan/Hong Kong Gray Market** | iPhone (all models); premium Samsung | Via agent (~USD 30–50 / unit shipping); 20–35% COGS reduction vs local |
 | **Carrier Return Lots** | Mixed models; Grade B dominant | Requires wholesale relationship; batch purchase 20+ units |
+
+**Minimum SKU count (Tier B):** Maintain a minimum of **4–6 SKUs** spread across **3–4 brands/models**. Example: Samsung Galaxy A-series + Samsung Galaxy S-series + iPhone 13/14 + Xiaomi 13 series. This spread reduces single-model obsolescence risk and ensures that a new device launch (e.g. Samsung A56 superseding A55) affects only a portion of inventory at any one time.
+
+**Note on Tier B sourcing channels:** In addition to the structured sources above, **1688.com / Alibaba agent** sourcing is a viable option for Tier B — agents can procure trade-in lots and graded stock (Samsung, Xiaomi, and iPhone) from Chinese secondary markets at competitive COGS, typically shipped via a freight forwarder with 7–14 day lead time. Compare COGS carefully against Japan/HK gray-market rates; 1688 lots tend to be Grade B/C dominant and require more in-house grading and repair work.
 
 **Note on Japan/HK Gray Market (Tier B):** Japan is the largest source of high-quality used iPhones globally. Grade A condition at 20–30% below Indonesia local market COGS. Requires a sourcing agent (IDR 30–50/unit equivalent shipping + agent fee ~5–8%). IDR depreciation raises USD/JPY acquisition cost — batch-buy when IDR is strong. This route is viable at Tier B but adds 2–4 week lead time per batch and currency exposure.
 
@@ -206,14 +214,15 @@ Optimal Entry:          IDR 150,000,000+
 | Monthly Gross Profit | IDR 3,614,000 |
 | Platform Fee (4.25%) | IDR 366,000 |
 | Shipping Cost | IDR 34,000 |
+| BNPL Merchant Fee (40% × 3%) | IDR 103,000 |
 | Returns Cost (4%) | IDR 344,000 |
 | Packaging Cost | IDR 7,000 |
-| **Monthly Net Profit** | **IDR 2,863,000** |
-| Break-Even (months) | **7.0 months** |
-| 6-Month Cumulative Net | IDR 17,178,000 |
-| 12-Month Cumulative Net | IDR 34,356,000 |
-| ROI at 12M | **171.8%** |
-| Risk/Reward Ratio | **4.9 : 1** |
+| **Monthly Net Profit** | **IDR 2,760,000** |
+| Break-Even (months) | **7.2 months** |
+| 6-Month Cumulative Net | IDR 16,560,000 |
+| 12-Month Cumulative Net | IDR 33,120,000 |
+| ROI at 12M | **165.6%** |
+| Risk/Reward Ratio | **4.7 : 1** |
 
 ---
 
@@ -295,14 +304,15 @@ Optimal Entry:          IDR 150,000,000+
 | Monthly Gross Profit | IDR 28,966,000 |
 | Platform Fee (4.25%) | IDR 2,931,000 |
 | Shipping Cost | IDR 276,000 |
+| BNPL Merchant Fee (40% × 3%) | IDR 828,000 |
 | Returns Cost (4%) | IDR 2,759,000 |
 | Packaging Cost | IDR 55,000 |
-| **Monthly Net Profit** | **IDR 22,945,000** |
-| Break-Even (months) | **6.5 months** |
-| 6-Month Cumulative Net | IDR 137,670,000 |
-| 12-Month Cumulative Net | IDR 275,340,000 |
-| ROI at 12M | **183.6%** |
-| Risk/Reward Ratio | **5.2 : 1** |
+| **Monthly Net Profit** | **IDR 22,117,000** |
+| Break-Even (months) | **6.8 months** |
+| 6-Month Cumulative Net | IDR 132,702,000 |
+| 12-Month Cumulative Net | IDR 265,404,000 |
+| ROI at 12M | **176.9%** |
+| Risk/Reward Ratio | **5.1 : 1** |
 
 ---
 
@@ -389,14 +399,14 @@ Rationale for 35% max loss:
 
 | Scenario | Starting Capital | Max Loss (35%) | 12M Net Profit | R/R Ratio | Rating |
 |---|---|---|---|---|---|
-| Conservative / Tier A | IDR 20,000,000 | IDR 7,000,000 | IDR 34,356,000 | **4.9 : 1** | Acceptable |
+| Conservative / Tier A | IDR 20,000,000 | IDR 7,000,000 | IDR 33,120,000 | **4.7 : 1** | Acceptable |
 | Balanced / Tier A | IDR 20,000,000 | IDR 7,000,000 | IDR 65,448,000 | **9.3 : 1** | Strong |
 | Aggressive / Tier A | IDR 20,000,000 | IDR 7,000,000 | IDR 113,004,000 | **16.1 : 1** | Exceptional |
-| Conservative / Tier B | IDR 150,000,000 | IDR 52,500,000 | IDR 275,340,000 | **5.2 : 1** | Acceptable |
+| Conservative / Tier B | IDR 150,000,000 | IDR 52,500,000 | IDR 265,404,000 | **5.1 : 1** | Acceptable |
 | Balanced / Tier B | IDR 150,000,000 | IDR 52,500,000 | IDR 523,668,000 | **10.0 : 1** | Strong |
 | Aggressive / Tier B | IDR 150,000,000 | IDR 52,500,000 | IDR 904,056,000 | **17.2 : 1** | Exceptional |
 
-**Key insight:** Unlike accessories (15% max loss), refurbished phones carry a 35% max loss assumption reflecting sourcing quality risk. Despite this higher denominator, the R/R ratios remain strong-to-exceptional in Balanced and Aggressive scenarios because the per-unit gross margin (42–54%) is the highest of all hardware categories. The Conservative/Tier A scenario at 4.9:1 is acceptable — not spectacular — but represents a disciplined entry into the category.
+**Key insight:** Unlike accessories (15% max loss), refurbished phones carry a 35% max loss assumption reflecting sourcing quality risk. Despite this higher denominator, the R/R ratios remain strong-to-exceptional in Balanced and Aggressive scenarios because the per-unit gross margin (42–54%) is the highest of all hardware categories. The Conservative/Tier A scenario at 4.7:1 is acceptable — not spectacular — but represents a disciplined entry into the category.
 
 > **Note:** The R/R ratios above are derived from the formula: (12M Net Profit) ÷ (Starting Capital × 35% max loss). They are authoritative computed values based on the full scenario model. Any pre-calculation estimate ratios cited in planning documents are illustrative placeholders; the formula-derived values in this table are the definitive figures.
 
@@ -566,9 +576,9 @@ The bottom ~10% outcome is characterised by a combination of adverse sourcing an
 
 ---
 
-### Risk 3: Temu / Facebook Informal Competition
+### Risk 3: Temu / AliExpress / Pinduoduo / Facebook Informal Competition
 
-**Description:** Informal peer-to-peer refurb sellers on Facebook Marketplace and OLX list Grade B/C units with no documentation, no guarantee, and no grading system at prices 20–30% below a certified seller's listings. Temu does not directly sell used smartphones, but the broader consumer habit of expecting ultra-low prices creates downward price pressure in the informal segment.
+**Description:** Informal peer-to-peer refurb sellers on Facebook Marketplace and OLX list Grade B/C units with no documentation, no guarantee, and no grading system at prices 20–30% below a certified seller's listings. Temu, AliExpress, and Pinduoduo do not directly sell used smartphones, but their aggressive discount culture and the consumer habit of expecting ultra-low prices they have cultivated creates downward price pressure in the informal segment — buyers anchored to IDR 150,000 phone cases expect similar pricing logic to apply to refurbished handsets.
 
 **Impact:** Medium. Price-sensitive buyers may choose the cheaper informal listing over a documented certified one.
 
@@ -634,7 +644,7 @@ Certified refurbished smartphones represent the **highest net margin per unit of
 
 ---
 
-### Tier A: [GO]
+### Tier A: [Go]
 
 ```
 Verdict:        GO
@@ -644,7 +654,7 @@ Optimal entry: IDR 15,000,000 – IDR 20,000,000 (mixed 5–8 unit portfolio)
 
 Rationale:
 - Highest net margin of any hardware category at any capital tier.
-- IDR 20M base case: 337.6% ROI over 12 months at 60-day turn, 48% GM.
+- IDR 20M base case: 327.2% ROI over 12 months at 60-day turn, 48% GM.
 - Start with Samsung Galaxy A-series: widest supply in Indonesia, easiest
   to source at Grade B from OLX/Facebook, fastest turnover, lowest risk
   of sourcing faults vs iPhone.
@@ -665,7 +675,7 @@ If this is maintained, the category returns are exceptional.
 
 ---
 
-### Tier B: [GO]
+### Tier B: [Go]
 
 ```
 Verdict:        GO
