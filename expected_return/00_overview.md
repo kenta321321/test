@@ -19,12 +19,12 @@ Starting capital reference: the Balanced/Tier A scenario capital as modelled in 
 
 | Rank | Category | Balanced 12M Net (IDR) | Balanced ROI% | Balanced R/R | Tier A Verdict |
 |---|---|---|---|---|---|
-| 1 | Accessories | 47,700,000 | 238.5% | 15.9 : 1 | [GO] |
-| 2 | Refurbished Smartphones | 65,448,000 | 327.2% | 9.3 : 1 | [GO] |
-| 3 | Wearables | 47,916,000 | 159.7% | 6.4 : 1 | [GO] |
-| 4 | Tablets | 16,824,000 | 42.1% | 1.20 : 1 | [CONDITIONAL] |
-| 5 | New Smartphones | 8,640,000 | 24.7% | 0.62 : 1 | [CONDITIONAL] |
-| 6 | Laptops / AI PC | — | — | — | [NO-GO] |
+| 1 | Accessories | 47,700,000 | 238.5% | 15.9 : 1 | [Go] |
+| 2 | Refurbished Smartphones | 65,448,000 | 327.2% | 9.3 : 1 | [Go] |
+| 3 | Wearables | 47,916,000 | 159.7% | 6.4 : 1 | [Go] |
+| 4 | Tablets | 16,824,000 | 42.1% | 1.20 : 1 | [Cond] |
+| 5 | New Smartphones | 8,640,000 | 24.7% | 0.62 : 1 | [Cond] |
+| 6 | Laptops / AI PC | — | — | — | [No-Go] |
 
 > **Sort key:** Balanced R/R ratio (descending). Accessories ranks #1 by R/R at Tier A; Refurbished ranks #2 with higher absolute 12M net despite lower R/R, because refurbished max-loss denominator is 35% vs accessories 15%. Laptops are excluded from Tier A entirely — minimum viable capital exceeds the IDR 80M ceiling.
 
@@ -36,12 +36,12 @@ Starting capital reference: the Balanced/Tier B scenario capital as modelled in 
 
 | Rank | Category | Balanced 12M Net (IDR) | Balanced ROI% | Balanced R/R | Tier B Verdict |
 |---|---|---|---|---|---|
-| 1 | Accessories | 301,284,000 | 301.3% | 20.1 : 1 | [GO] |
-| 2 | Refurbished Smartphones | 523,668,000 | 349.1% | 10.0 : 1 | [GO] |
-| 3 | Wearables | 255,552,000 | 159.7% | 6.4 : 1 | [GO] |
-| 4 | Laptops / AI PC | 168,432,000 | 67.4% | 1.50 : 1 | [CONDITIONAL GO] |
-| 5 | Tablets | 77,412,000 | 48.4% | 1.38 : 1 | [CONDITIONAL] |
-| 6 | New Smartphones | 46,080,000 | 23.0% | 0.58 : 1 | [CONDITIONAL] |
+| 1 | Accessories | 301,284,000 | 301.3% | 20.1 : 1 | [Go] |
+| 2 | Refurbished Smartphones | 523,668,000 | 349.1% | 10.0 : 1 | [Go] |
+| 3 | Wearables | 255,552,000 | 159.7% | 6.4 : 1 | [Go] |
+| 4 | Laptops / AI PC | 168,432,000 | 67.4% | 1.50 : 1 | [Cond] |
+| 5 | Tablets | 77,412,000 | 48.4% | 1.38 : 1 | [Cond] |
+| 6 | New Smartphones | 46,080,000 | 23.0% | 0.58 : 1 | [Cond] |
 
 > **Note:** Refurbished Smartphones produces higher absolute 12M net (IDR 523.7M vs IDR 301.3M) and higher ROI% (349.1% vs 301.3%) than Accessories at Tier B, but Accessories ranks #1 by R/R because its max-loss denominator is 15% vs refurbished 35%. Both are strong GO categories; the ranking difference reflects risk profile, not return quality. Operators who have mastered sourcing inspection should weight refurbished more heavily. New Smartphones ranks last at Tier B Balanced — the 0.58:1 R/R confirms that the category only becomes viable at the Aggressive profile.
 
@@ -81,17 +81,17 @@ Format: **Tier A verdict / Tier B verdict** for each scenario.
 
 | Category | Conservative | Balanced | Aggressive |
 |---|---|---|---|
-| Accessories | [GO] / [GO] | [GO] / [GO] | [GO] / [GO] |
-| Refurbished Smartphones | [GO] / [GO] | [GO] / [GO] | [GO] / [GO] |
-| New Smartphones | [NO-GO] / [NO-GO] | [CONDITIONAL] / [CONDITIONAL] | [CONDITIONAL] / [GO] |
-| Wearables | [GO] / [GO] | [GO] / [GO] | [GO] / [GO] |
-| Laptops / AI PC | [NO-GO] / [NO-GO] | [NO-GO] / [CONDITIONAL GO] | [NO-GO] / [CONDITIONAL GO] |
-| Tablets | [CONDITIONAL] / [CONDITIONAL] | [CONDITIONAL] / [CONDITIONAL] | [CONDITIONAL] / [CONDITIONAL] |
+| Accessories | [Go] / [Go] | [Go] / [Go] | [Go] / [Go] |
+| Refurbished Smartphones | [Go] / [Go] | [Go] / [Go] | [Go] / [Go] |
+| New Smartphones | [No-Go] / [No-Go] | [Cond] / [Cond] | [Cond] / [Go] |
+| Wearables | [Go] / [Go] | [Go] / [Go] | [Go] / [Go] |
+| Laptops / AI PC | [No-Go] / [No-Go] | [No-Go] / [Cond] | [No-Go] / [Cond] |
+| Tablets | [Cond] / [Cond] | [Cond] / [Cond] | [Cond] / [Cond] |
 
 **Reading key:**
-- **[GO]** — Proceed; positive risk-adjusted returns; recommended
-- **[CONDITIONAL]** — Viable under specific conditions stated in the individual product file; not recommended as a primary standalone category for beginners
-- **[NO-GO]** — Do not deploy capital in this configuration; expected returns do not justify the risk
+- **[Go]** — Proceed; positive risk-adjusted returns; recommended
+- **[Cond]** — Viable under specific conditions stated in the individual product file; not recommended as a primary standalone category for beginners
+- **[No-Go]** — Do not deploy capital in this configuration; expected returns do not justify the risk
 
 **Cross-matrix observations:**
 1. Accessories and Wearables are GO across all 6 scenario/tier combinations — the only two categories with no scenario-level restrictions.
