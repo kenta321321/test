@@ -116,7 +116,7 @@ Optimal Entry:          IDR 40,000,000 – IDR 65,000,000
 
 ### Tier B — IDR 80–800 juta Entry
 
-**[Go]** — Tier B enables premium positioning including Samsung Galaxy Tab S and, with authorised or gray-market discipline, iPad. At IDR 100M+, a reseller can hold 14+ bundled units, diversify across premium and mid-range SKUs, and fund the accessory bundle stock that drives average order value to IDR 8M+.
+**[Cond]** — Tier B enables premium positioning including Samsung Galaxy Tab S and, with authorised or gray-market discipline, iPad. At IDR 100M+, a reseller can hold 14+ bundled units, diversify across premium and mid-range SKUs, and fund the accessory bundle stock that drives average order value to IDR 8M+.
 
 ```
 Minimum Viable Entry:   IDR 100,000,000 (Scenario 4 — Conservative)
