@@ -17,6 +17,8 @@ This calculator answers the question: **"I have IDR X to invest — how should I
 
 For each of the 11 capital breakpoints, three pre-computed portfolio allocations are provided — Conservative, Balanced, and Aggressive — with projected 12-month gross profit, 12-month net profit, and ROI%.
 
+Capital allocations shown are starting recommendations, not rigid rules — adjust based on local supplier availability and market conditions.
+
 ### Methodology
 
 1. **Category ROI% rates** are extracted directly from the scenario models in files 01–06. Each category's Tier A rate (used for breakpoints IDR 5M–80M) and Tier B rate (used for IDR 100M–800M) are applied to the relevant allocation slice.
@@ -34,13 +36,13 @@ For each of the 11 capital breakpoints, three pre-computed portfolio allocations
 | **Wearables** | 64.6% | 159.7% | 346.5% | 64.6% | 159.7% | 346.5% |
 | **Tablets** | 20.2% | 42.1% | 75.4% | 23.6% | 48.4% | 81.7% |
 | **Smartphones (New)** | 8.8% | 24.7% | 48.7% | 8.7% | 23.0% | 46.5% |
-| **Laptops** | No-Go | No-Go | No-Go | 35.5% | 67.4% | 107.0% |
+| **Laptops** | [No-Go] | [No-Go] | [No-Go] | 35.5% | 67.4% | 107.0% |
 
 ### Category Eligibility by Tier
 
 **Tier A breakpoints (IDR 5M, 10M, 25M, 50M, 80M):**
-- Eligible: Accessories, Refurbished Smartphones, Wearables, Tablets (Conditional), Smartphones New (Conditional)
-- **Laptops: No-Go at Tier A.** Minimum viable laptop deployment requires IDR 100M+ (see 05_laptops_ai_pc.md Section 2).
+- Eligible: Accessories, Refurbished Smartphones, Wearables, Tablets [Cond], Smartphones New [Cond]
+- **Laptops: [No-Go] at Tier A.** Minimum viable laptop deployment requires IDR 100M+ (see 05_laptops_ai_pc.md Section 2).
 
 **Tier B breakpoints (IDR 100M, 150M, 200M, 250M, 500M, 800M):**
 - All categories eligible
@@ -288,5 +290,5 @@ All ROI%, 12M Net Profit, and R/R figures are extracted from the authoritative s
 | `02_refurbished.md` | Certified Refurbished Smartphones | Scenarios 1–6 (Tier A: IDR 20M; Tier B: IDR 150M) |
 | `03_smartphones.md` | New Mid-Range Smartphones | Scenarios 1–6 (Tier A: IDR 20M–60M; Tier B: IDR 120M–350M) |
 | `04_wearables.md` | Wearables (Smartwatches, TWS, Fitness Trackers) | Scenarios 1–6 (Tier A: IDR 20M–50M; Tier B: IDR 100M–250M) |
-| `05_laptops_ai_pc.md` | AI Laptops & Gaming Laptops | Scenarios 4–6 only (Tier B: IDR 150M–400M; Tier A: No-Go) |
+| `05_laptops_ai_pc.md` | AI Laptops & Gaming Laptops | Scenarios 4–6 only (Tier B: IDR 150M–400M; Tier A: [No-Go]) |
 | `06_tablets.md` | Tablets | Scenarios 1–6 (Tier A: IDR 25M–65M; Tier B: IDR 100M–280M) |
