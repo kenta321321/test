@@ -181,6 +181,7 @@ Optimal Entry:          IDR 150,000,000+
 - **Max capital loss %:** 35% (smartphones are serialised, grade-sensitive, and subject to rapid model obsolescence)
 - **Tier A:** IDR 20M starting capital; IDR 15M COGS deployed; IDR 5M working capital reserve
 - **Tier B:** IDR 150M starting capital; IDR 120M COGS deployed; IDR 30M working capital reserve
+- **BNPL fee:** 40% of buyers use BNPL on purchases >IDR 3.2M; merchant fee 3% → effective revenue charge 1.2% applied to all revenue as a blended rate.
 
 **Revenue formula:** Monthly Revenue = (COGS Deployed ÷ Turn Days × 30) ÷ (1 − GM%)
 **Shipping formula:** (Monthly Revenue ÷ IDR 2,500,000) × IDR 10,000
@@ -214,7 +215,7 @@ Optimal Entry:          IDR 150,000,000+
 | Monthly Gross Profit | IDR 3,614,000 |
 | Platform Fee (4.25%) | IDR 366,000 |
 | Shipping Cost | IDR 34,000 |
-| BNPL Merchant Fee (40% × 3%) | IDR 103,000 |
+| BNPL Merchant Fee (1.2% of revenue) | IDR 103,000 |
 | Returns Cost (4%) | IDR 344,000 |
 | Packaging Cost | IDR 7,000 |
 | **Monthly Net Profit** | **IDR 2,760,000** |
@@ -241,7 +242,7 @@ Optimal Entry:          IDR 150,000,000+
 | Monthly Gross Profit | IDR 6,923,000 |
 | Platform Fee (4.50%) | IDR 649,000 |
 | Shipping Cost | IDR 58,000 |
-| BNPL Merchant Fee (40% × 3%) | IDR 173,000 |
+| BNPL Merchant Fee (1.2% of revenue) | IDR 173,000 |
 | Returns Cost (4%) | IDR 577,000 |
 | Packaging Cost | IDR 12,000 |
 | **Monthly Net Profit** | **IDR 5,454,000** |
@@ -268,7 +269,7 @@ Optimal Entry:          IDR 150,000,000+
 | Monthly Gross Profit | IDR 11,739,000 |
 | Platform Fee (5.00%) | IDR 1,087,000 |
 | Shipping Cost | IDR 87,000 |
-| BNPL Merchant Fee (40% × 3%) | IDR 261,000 |
+| BNPL Merchant Fee (1.2% of revenue) | IDR 261,000 |
 | Returns Cost (4%) | IDR 870,000 |
 | Packaging Cost | IDR 17,000 |
 | **Monthly Net Profit** | **IDR 9,417,000** |
@@ -304,7 +305,7 @@ Optimal Entry:          IDR 150,000,000+
 | Monthly Gross Profit | IDR 28,966,000 |
 | Platform Fee (4.25%) | IDR 2,931,000 |
 | Shipping Cost | IDR 276,000 |
-| BNPL Merchant Fee (40% × 3%) | IDR 828,000 |
+| BNPL Merchant Fee (1.2% of revenue) | IDR 828,000 |
 | Returns Cost (4%) | IDR 2,759,000 |
 | Packaging Cost | IDR 55,000 |
 | **Monthly Net Profit** | **IDR 22,117,000** |
@@ -331,7 +332,7 @@ Optimal Entry:          IDR 150,000,000+
 | Monthly Gross Profit | IDR 55,385,000 |
 | Platform Fee (4.50%) | IDR 5,192,000 |
 | Shipping Cost | IDR 462,000 |
-| BNPL Merchant Fee (40% × 3%) | IDR 1,385,000 |
+| BNPL Merchant Fee (1.2% of revenue) | IDR 1,385,000 |
 | Returns Cost (4%) | IDR 4,615,000 |
 | Packaging Cost | IDR 92,000 |
 | **Monthly Net Profit** | **IDR 43,639,000** |
@@ -358,7 +359,7 @@ Optimal Entry:          IDR 150,000,000+
 | Monthly Gross Profit | IDR 93,913,000 |
 | Platform Fee (5.00%) | IDR 8,696,000 |
 | Shipping Cost | IDR 696,000 |
-| BNPL Merchant Fee (40% × 3%) | IDR 2,087,000 |
+| BNPL Merchant Fee (1.2% of revenue) | IDR 2,087,000 |
 | Returns Cost (4%) | IDR 6,957,000 |
 | Packaging Cost | IDR 139,000 |
 | **Monthly Net Profit** | **IDR 75,338,000** |
@@ -431,9 +432,9 @@ Best-case outcomes require at least 3 of the following 5 conditions to be simult
 | **Tier A** | **IDR 90,000,000 – IDR 140,000,000** | iPhone 15 Pro Grade A sourcing at IDR 5M; viral listing; 2-week turn on premium units; early profits reinvested into higher-COGS iPhone allocation | IDR 7.5M – IDR 11.7M/month |
 | **Tier B** | **IDR 700,000,000 – IDR 950,000,000** | Japan/HK batch sourcing reducing COGS by 25–30%; full pipeline + in-house repair; sustained 45-day turn; iPhone 15 series dominant | IDR 58M – IDR 79M/month |
 
-**Note on Tier A best case:** These figures represent the Aggressive Tier A scenario output (IDR 116M) as the lower reference, with meaningful upside from a viral listing event and iPhone 15 Pro Grade A unit sourcing that exceeds the blended 54% GM assumed in the model. The IDR 90–140M range brackets the Aggressive scenario output (IDR 116M at its centre). Achieving the top of the range requires iPhone 15 Pro Grade A at sub-IDR 5.5M COGS with consistent 45-day turn — achievable but requires an active Japan/HK sourcing relationship even at Tier A scale.
+**Note on Tier A best case:** These figures represent the Aggressive Tier A scenario output (IDR 113M) as the lower reference, with meaningful upside from a viral listing event and iPhone 15 Pro Grade A unit sourcing that exceeds the blended 54% GM assumed in the model. The IDR 90–140M range brackets the Aggressive scenario output (IDR 113M at its anchor). Achieving the top of the range requires iPhone 15 Pro Grade A at sub-IDR 5.5M COGS with consistent 45-day turn — achievable but requires an active Japan/HK sourcing relationship even at Tier A scale.
 
-**Note on Tier B best case:** At IDR 700–950M 12-month net, the reseller is operating a structured refurbishment business, not just a reseller operation. The Aggressive Tier B scenario (IDR 929M) sits at the top of this range and represents what is achievable under optimal conditions: Japan/HK sourcing pipeline fully operational, in-house screen and battery replacement reducing Grade B-to-Grade A upgrade COGS, and consistent 45-day inventory rotation across 50+ units at scale.
+**Note on Tier B best case:** At IDR 700–950M 12-month net, the reseller is operating a structured refurbishment business, not just a reseller operation. The Aggressive Tier B scenario (IDR 904M) sits at the top of this range and represents what is achievable under optimal conditions: Japan/HK sourcing pipeline fully operational, in-house screen and battery replacement reducing Grade B-to-Grade A upgrade COGS, and consistent 45-day inventory rotation across 50+ units at scale.
 
 ---
 
@@ -484,8 +485,6 @@ The bottom ~10% outcome is characterised by a combination of adverse sourcing an
 **Maximum capital loss risk:** 35% of starting capital. For Tier A: IDR 7,000,000. For Tier B: IDR 52,500,000. These worst-case losses are triggered primarily by sourcing failure — purchasing units from unverified suppliers without physical inspection or IMEI verification. They are almost entirely preventable with discipline.
 
 **The defining worst-case characteristic of refurbished vs. accessories:** Unlike accessories, refurbished phones can generate total loss on individual units (locked/blacklisted devices are worthless). The portfolio approach (7 units at Tier A, 50 units at Tier B) diversifies this risk such that even 2–3 total-loss units do not sink the overall return — but they do make the difference between a strong result and a marginal one.
-
-> **TAX NOTE:** All projections in this document are pre-tax. PPh (Pajak Penghasilan) on net profit applies to all business income in Indonesia. Budget 5–10% of net profit for tax obligations. At Tier B scale (monthly net profit exceeding IDR 22M), formal UMKM registration and proper bookkeeping are strongly recommended. Consult a local tax advisor (konsultan pajak) for UMKM Final PPh rates and obligations specific to your business structure.
 
 ---
 
@@ -685,9 +684,9 @@ Optimal entry: IDR 150,000,000 (40–60 unit rolling inventory; full 3-brand por
 
 Rationale:
 - Full refurbishment pipeline (buy-inspect-grade-repair-resell) at 40–60
-  unit scale achieves 12-month net returns of IDR 275–540M+ under
+  unit scale achieves 12-month net returns of IDR 265–524M+ under
   conservative-to-balanced execution.
-- Aggressive Tier B scenario: IDR 929M 12-month net profit — best
+- Aggressive Tier B scenario: IDR 904M 12-month net profit — best
   risk-adjusted hardware play available at the IDR 150M capital tier.
 - Japan/HK gray-market sourcing at this scale reduces iPhone COGS by
   20–30%, transforming the blended GM from 42% (conservative domestic)
