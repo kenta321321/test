@@ -213,6 +213,7 @@ Tier A wholesale.
 - **Shipping formula:** Monthly Units Sold × IDR 10,000
 - **Packaging formula:** Monthly Units Sold × IDR 3,000
 - **Monthly units sold:** (COGS Deployed ÷ Avg COGS per unit) ÷ (Turn Days ÷ 30)
+- **Deployed-units convention:** In scenarios where inventory units exceed deployed COGS, one unit is held as a display/reserve unit and not counted toward the revenue model basis; average COGS is calculated over deployed units only.
 
 ---
 
@@ -397,6 +398,7 @@ Tier A wholesale.
 | POCO X6 Pro | 8 | IDR 5,250,000 | IDR 42,000,000 |
 | Samsung Galaxy S23 FE | 2 | IDR 7,000,000 | IDR 14,000,000 |
 | iPhone 14 | 1 | IDR 6,750,000 | IDR 6,750,000 (rounding adj.) |
+| Working capital reserve / rounding | — | — | −IDR 2,750,000 |
 | **TOTAL** | **35 units → 32 deployed** | **Avg IDR 5,000,000** | **IDR 160,000,000** |
 
 > 32 units; avg COGS IDR 5,000,000; avg sell price IDR 5,882,000 (15% GM); 16 units/month at 60-day turn.
