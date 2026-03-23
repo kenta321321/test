@@ -188,12 +188,12 @@ Optimal Entry:          IDR 150,000,000+
 
 | Unit | Quantity | Unit COGS | Total COGS |
 |---|---|---|---|
-| Samsung Galaxy A54 Grade A | 3 | IDR 2,000,000 | IDR 6,000,000 |
+| Samsung Galaxy A54 Grade A | 2 | IDR 2,000,000 | IDR 4,000,000 |
 | Xiaomi 13T Grade A | 2 | IDR 1,800,000 | IDR 3,600,000 |
 | iPhone 13 Grade B | 2 | IDR 3,700,000 | IDR 7,400,000 |
-| **TOTAL** | **7 units** | **Avg IDR 2,143,000** | **IDR 17,000,000** |
+| **TOTAL** | **6 units** | **Avg IDR 2,500,000** | **IDR 15,000,000** |
 
-> 7 units; avg COGS IDR 2,143,000; avg sell price IDR 3,693,000 (42% blended GM); 2.33 units/month at 90-day turn.
+> 6 units; avg COGS IDR 2,500,000; avg sell price IDR 4,310,000 (42% blended GM); 2.00 units/month at 90-day turn.
 
 | Metric | Value |
 |---|---|
@@ -232,14 +232,15 @@ Optimal Entry:          IDR 150,000,000+
 | Monthly Gross Profit | IDR 6,923,000 |
 | Platform Fee (4.50%) | IDR 649,000 |
 | Shipping Cost | IDR 58,000 |
+| BNPL Merchant Fee (40% × 3%) | IDR 173,000 |
 | Returns Cost (4%) | IDR 577,000 |
 | Packaging Cost | IDR 12,000 |
-| **Monthly Net Profit** | **IDR 5,627,000** |
-| Break-Even (months) | **3.6 months** |
-| 6-Month Cumulative Net | IDR 33,762,000 |
-| 12-Month Cumulative Net | IDR 67,524,000 |
-| ROI at 12M | **337.6%** |
-| Risk/Reward Ratio | **9.6 : 1** |
+| **Monthly Net Profit** | **IDR 5,454,000** |
+| Break-Even (months) | **3.7 months** |
+| 6-Month Cumulative Net | IDR 32,724,000 |
+| 12-Month Cumulative Net | IDR 65,448,000 |
+| ROI at 12M | **327.2%** |
+| Risk/Reward Ratio | **9.3 : 1** |
 
 ---
 
@@ -258,14 +259,15 @@ Optimal Entry:          IDR 150,000,000+
 | Monthly Gross Profit | IDR 11,739,000 |
 | Platform Fee (5.00%) | IDR 1,087,000 |
 | Shipping Cost | IDR 87,000 |
+| BNPL Merchant Fee (40% × 3%) | IDR 261,000 |
 | Returns Cost (4%) | IDR 870,000 |
 | Packaging Cost | IDR 17,000 |
-| **Monthly Net Profit** | **IDR 9,678,000** |
+| **Monthly Net Profit** | **IDR 9,417,000** |
 | Break-Even (months) | **2.1 months** |
-| 6-Month Cumulative Net | IDR 58,068,000 |
-| 12-Month Cumulative Net | IDR 116,136,000 |
-| ROI at 12M | **580.7%** |
-| Risk/Reward Ratio | **16.6 : 1** |
+| 6-Month Cumulative Net | IDR 56,502,000 |
+| 12-Month Cumulative Net | IDR 113,004,000 |
+| ROI at 12M | **565.0%** |
+| Risk/Reward Ratio | **16.1 : 1** |
 
 ---
 
@@ -319,14 +321,15 @@ Optimal Entry:          IDR 150,000,000+
 | Monthly Gross Profit | IDR 55,385,000 |
 | Platform Fee (4.50%) | IDR 5,192,000 |
 | Shipping Cost | IDR 462,000 |
+| BNPL Merchant Fee (40% × 3%) | IDR 1,385,000 |
 | Returns Cost (4%) | IDR 4,615,000 |
 | Packaging Cost | IDR 92,000 |
-| **Monthly Net Profit** | **IDR 45,024,000** |
-| Break-Even (months) | **3.3 months** |
-| 6-Month Cumulative Net | IDR 270,144,000 |
-| 12-Month Cumulative Net | IDR 540,288,000 |
-| ROI at 12M | **360.2%** |
-| Risk/Reward Ratio | **10.3 : 1** |
+| **Monthly Net Profit** | **IDR 43,639,000** |
+| Break-Even (months) | **3.4 months** |
+| 6-Month Cumulative Net | IDR 261,834,000 |
+| 12-Month Cumulative Net | IDR 523,668,000 |
+| ROI at 12M | **349.1%** |
+| Risk/Reward Ratio | **10.0 : 1** |
 
 ---
 
@@ -345,14 +348,15 @@ Optimal Entry:          IDR 150,000,000+
 | Monthly Gross Profit | IDR 93,913,000 |
 | Platform Fee (5.00%) | IDR 8,696,000 |
 | Shipping Cost | IDR 696,000 |
+| BNPL Merchant Fee (40% × 3%) | IDR 2,087,000 |
 | Returns Cost (4%) | IDR 6,957,000 |
 | Packaging Cost | IDR 139,000 |
-| **Monthly Net Profit** | **IDR 77,425,000** |
-| Break-Even (months) | **1.9 months** |
-| 6-Month Cumulative Net | IDR 464,550,000 |
-| 12-Month Cumulative Net | IDR 929,100,000 |
-| ROI at 12M | **619.4%** |
-| Risk/Reward Ratio | **17.7 : 1** |
+| **Monthly Net Profit** | **IDR 75,338,000** |
+| Break-Even (months) | **2.0 months** |
+| 6-Month Cumulative Net | IDR 452,028,000 |
+| 12-Month Cumulative Net | IDR 904,056,000 |
+| ROI at 12M | **602.7%** |
+| Risk/Reward Ratio | **17.2 : 1** |
 
 ---
 
@@ -386,11 +390,11 @@ Rationale for 35% max loss:
 | Scenario | Starting Capital | Max Loss (35%) | 12M Net Profit | R/R Ratio | Rating |
 |---|---|---|---|---|---|
 | Conservative / Tier A | IDR 20,000,000 | IDR 7,000,000 | IDR 34,356,000 | **4.9 : 1** | Acceptable |
-| Balanced / Tier A | IDR 20,000,000 | IDR 7,000,000 | IDR 67,524,000 | **9.6 : 1** | Strong |
-| Aggressive / Tier A | IDR 20,000,000 | IDR 7,000,000 | IDR 116,136,000 | **16.6 : 1** | Exceptional |
+| Balanced / Tier A | IDR 20,000,000 | IDR 7,000,000 | IDR 65,448,000 | **9.3 : 1** | Strong |
+| Aggressive / Tier A | IDR 20,000,000 | IDR 7,000,000 | IDR 113,004,000 | **16.1 : 1** | Exceptional |
 | Conservative / Tier B | IDR 150,000,000 | IDR 52,500,000 | IDR 275,340,000 | **5.2 : 1** | Acceptable |
-| Balanced / Tier B | IDR 150,000,000 | IDR 52,500,000 | IDR 540,288,000 | **10.3 : 1** | Strong |
-| Aggressive / Tier B | IDR 150,000,000 | IDR 52,500,000 | IDR 929,100,000 | **17.7 : 1** | Exceptional |
+| Balanced / Tier B | IDR 150,000,000 | IDR 52,500,000 | IDR 523,668,000 | **10.0 : 1** | Strong |
+| Aggressive / Tier B | IDR 150,000,000 | IDR 52,500,000 | IDR 904,056,000 | **17.2 : 1** | Exceptional |
 
 **Key insight:** Unlike accessories (15% max loss), refurbished phones carry a 35% max loss assumption reflecting sourcing quality risk. Despite this higher denominator, the R/R ratios remain strong-to-exceptional in Balanced and Aggressive scenarios because the per-unit gross margin (42–54%) is the highest of all hardware categories. The Conservative/Tier A scenario at 4.9:1 is acceptable — not spectacular — but represents a disciplined entry into the category.
 
@@ -439,12 +443,12 @@ Best-case outcomes require at least 3 of the following 5 conditions to be simult
 
 | Tier | Base Case 12M Net | Key Driver | Monthly Run-Rate |
 |---|---|---|---|
-| **Tier A** | **~IDR 67,524,000** | 60-day turn; 48% blended GM; Tokopedia + Shopee + Facebook; WhatsApp responsive; documented grading | ~IDR 5,627,000/month |
-| **Tier B** | **~IDR 540,288,000** | 60-day turn; 48% blended GM; structured buy-grade-repair-resell pipeline; iBox + corporate batch; Shopee + Tokopedia + OLX | ~IDR 45,024,000/month |
+| **Tier A** | **~IDR 65,448,000** | 60-day turn; 48% blended GM; Tokopedia + Shopee + Facebook; WhatsApp responsive; documented grading | ~IDR 5,454,000/month |
+| **Tier B** | **~IDR 523,668,000** | 60-day turn; 48% blended GM; structured buy-grade-repair-resell pipeline; iBox + corporate batch; Shopee + Tokopedia + OLX | ~IDR 43,639,000/month |
 
-**Tier A base case interpretation:** IDR 67.5M in 12-month net profit on IDR 20M starting capital represents approximately **337.6% ROI**. This is the highest ROI base case of any hardware category modelled in this series. It is achievable for a reseller who: (a) sources from OLX/Facebook with physical inspection discipline, (b) grades and photographs all units consistently, (c) maintains a 30-day guarantee to justify the premium over informal listings, and (d) turns Samsung A-series units as volume while using 1–2 iPhone units per cycle for margin enhancement. The 60-day turn at 48% GM is realistic for a seller with 3–4 months of established sourcing relationships.
+**Tier A base case interpretation:** IDR 65.4M in 12-month net profit on IDR 20M starting capital represents approximately **327.2% ROI**. This is the highest ROI base case of any hardware category modelled in this series. It is achievable for a reseller who: (a) sources from OLX/Facebook with physical inspection discipline, (b) grades and photographs all units consistently, (c) maintains a 30-day guarantee to justify the premium over informal listings, and (d) turns Samsung A-series units as volume while using 1–2 iPhone units per cycle for margin enhancement. The 60-day turn at 48% GM is realistic for a seller with 3–4 months of established sourcing relationships.
 
-**Tier B base case interpretation:** IDR 540M net profit on IDR 150M starting capital (360.2% ROI) positions the reseller as a significant player in Indonesia's formalising certified refurb ecosystem. At this scale, applying for Tokopedia Mall or Shopee Mall status becomes viable, providing additional buyer trust signals and conversion rate improvement. Year 2 expansion at this capital level naturally extends into laptop refurbishment, higher-grade iPhone batches, or a physical store presence in a Tier 2 city.
+**Tier B base case interpretation:** IDR 523.7M net profit on IDR 150M starting capital (349.1% ROI) positions the reseller as a significant player in Indonesia's formalising certified refurb ecosystem. At this scale, applying for Tokopedia Mall or Shopee Mall status becomes viable, providing additional buyer trust signals and conversion rate improvement. Year 2 expansion at this capital level naturally extends into laptop refurbishment, higher-grade iPhone batches, or a physical store presence in a Tier 2 city.
 
 ---
 
