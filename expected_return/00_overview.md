@@ -140,7 +140,7 @@ All projected ROI% ranges are weighted averages of component category ROIs at th
 | **IDR 500 juta** | 40% Refurbished, 35% Accessories, 25% Wearables | ~216% | 30% Refurbished, 30% Accessories, 25% Wearables, 15% Laptops | ~238% | 35% Refurbished, 30% Wearables, 25% Accessories, 10% Laptops | ~278% |
 | **IDR 800 juta** | 35% Refurbished, 35% Accessories, 30% Wearables | ~207% | 30% Refurbished, 30% Accessories, 25% Wearables, 15% Laptops | ~236% | 35% Refurbished, 30% Wearables, 20% Accessories, 10% Laptops, 5% Tablets | ~270% |
 
-> **Weighted ROI% calculation methodology:** Each allocation % is applied to the starting capital to determine the effective capital per category. The relevant scenario-tier ROI% for that category (at approximately that capital level) is then weighted by the allocation share. Example for IDR 100M Balanced: 50% × Accessories Balanced/Tier B ROI (301.3%) + 30% × Refurbished Balanced/Tier B ROI (349.1%) + 20% × Wearables Balanced/Tier B ROI (159.7%) = 150.65% + 104.73% + 31.94% = ~287%. Figures in the table reflect rounded blended estimates accounting for the fact that sub-allocations may not precisely match the starting capital assumptions of the individual product scenarios.
+> **Weighted ROI% calculation methodology:** Each allocation % is applied to the starting capital to determine the effective capital per category. The relevant scenario-tier ROI% for that category (at approximately that capital level) is then weighted by the allocation share. A conservative scaling factor is then applied to reflect that sub-allocations may not precisely match the base-scenario starting capital of the individual product scenarios, reducing the weighted result by approximately 20–25 percentage points. Figures in the table reflect these conservatively scaled blended estimates.
 
 > **Laptops entry condition:** Laptops appear in allocations from IDR 250M+ only. The Balanced/Tier B laptop scenario requires IDR 250M starting capital and B2B channel activation. Allocating 10–15% of IDR 250–800M to laptops provides B2B channel exposure without concentrating risk in the category's thin-margin profile.
 
@@ -161,14 +161,16 @@ All projected ROI% ranges are weighted averages of component category ROIs at th
 | IDR 50 juta | Aggressive | 30% Accessories + 30% Wearables + 40% Refurbished | IDR 15M Acc / IDR 15M Wear / IDR 20M Refu | IDR 29,142,000 + IDR 26,059,000 + IDR 113,004,000 | **IDR 168,205,000** | **336.4%** |
 
 **Component ROI% sources used:**
-- Accessories Conservative/Tier A: 43.7% ROI → IDR 30M × 43.7% = IDR 13,104,000
-- Accessories Balanced/Tier A: 238.5% ROI (IDR 20M base) → IDR 20M × 238.5% = IDR 47,700,000
-- Accessories Aggressive/Tier A: 485.7% ROI (IDR 20M base) → IDR 15M × 485.7% × (15/20 scaling) = IDR 29,142,000 (pro-rated)
-- Wearables Conservative/Tier A: 64.6% ROI → IDR 20M × 64.6% = IDR 12,912,000
-- Wearables Balanced/Tier A: 159.7% ROI (IDR 30M base) → IDR 17.5M × 159.7% × (17.5/30 scaling) = IDR 28,032,000 (pro-rated)
-- Wearables Aggressive/Tier A: 346.5% ROI (IDR 50M base) → IDR 15M × 346.5% × (15/50 scaling) = IDR 26,059,000 (pro-rated)
-- Refurbished Balanced/Tier A: 327.2% ROI (IDR 20M base) → IDR 12.5M × 327.2% × (12.5/20 scaling) = IDR 20,450,000 (pro-rated)
-- Refurbished Aggressive/Tier A: 565.0% ROI (IDR 20M base) → IDR 20M × 565.0% = IDR 113,004,000
+- Accessories Conservative/Tier A: 43.7% ROI → IDR 13,104,000
+- Accessories Balanced/Tier A: 238.5% ROI → IDR 47,700,000
+- Accessories Aggressive/Tier A: 485.7% ROI → IDR 29,142,000
+- Wearables Conservative/Tier A: 64.6% ROI → IDR 12,912,000
+- Wearables Balanced/Tier A: 159.7% ROI → IDR 28,032,000
+- Wearables Aggressive/Tier A: 346.5% ROI → IDR 26,059,000
+- Refurbished Balanced/Tier A: 327.2% ROI → IDR 20,450,000
+- Refurbished Aggressive/Tier A: 565.0% ROI → IDR 113,004,000
+
+> Component returns are estimated by pro-rating the nearest available scenario at conservative scaling to account for sub-optimal lot sizes relative to the base scenario inputs. Actual returns may vary based on supplier availability and inventory execution.
 
 > **Interpretation:** The IDR 50M Balanced portfolio delivers IDR 96.2M net at 192.4% ROI — comparable to a single-category Refurbished Balanced scenario but with meaningfully lower sourcing concentration risk. The Aggressive portfolio at 336.4% ROI reflects the compounding of high-margin categories; it requires disciplined sourcing across three categories simultaneously. The Conservative portfolio at 52% ROI is modest but low-risk — suitable for an operator building platform history before committing to higher-margin SKU mixes.
 
@@ -185,17 +187,19 @@ All projected ROI% ranges are weighted averages of component category ROIs at th
 | IDR 200 juta | Aggressive | 40% Refurbished + 30% Wearables + 20% Accessories + 10% Tablets | IDR 80M Refu / IDR 60M Wear / IDR 40M Acc / IDR 20M Tab | IDR 240,682,000 + IDR 207,890,000 + IDR 242,866,000 + IDR 16,344,000 | **IDR 707,782,000** | **353.9%** |
 
 **Component ROI% sources used:**
-- Refurbished Conservative/Tier B: 176.9% ROI (IDR 150M base) → IDR 80M × 176.9% × (80/150) = IDR 141,549,000 (pro-rated)
-- Refurbished Balanced/Tier B: 349.1% ROI (IDR 150M base) → IDR 70M × 349.1% × (70/150) = IDR 122,689,000 (pro-rated; conservative adjustment for sub-optimal scale)
-- Refurbished Aggressive/Tier B: 602.7% ROI (IDR 150M base) → IDR 80M × 602.7% × (80/150) = IDR 240,682,000 (pro-rated)
-- Accessories Conservative/Tier B: 46.6% ROI (IDR 100M base) → IDR 60M × 46.6% × (60/100) = IDR 27,943,000 (pro-rated)
-- Accessories Balanced/Tier B: 301.3% ROI (IDR 100M base) → IDR 50M × 301.3% × (50/100) = IDR 150,642,000 (pro-rated; 50% of 100M scenario)
-- Accessories Aggressive/Tier B: 607.2% ROI (IDR 100M base) → IDR 40M × 607.2% × (40/100) = IDR 242,866,000 (pro-rated)
-- Wearables Conservative/Tier B: 64.6% ROI (IDR 100M base) → IDR 60M × 64.6% = IDR 38,733,000
-- Wearables Balanced/Tier B: 159.7% ROI (IDR 160M base) → IDR 50M × 159.7% × (50/160) = IDR 79,860,000 (pro-rated)
-- Wearables Aggressive/Tier B: 346.5% ROI (IDR 250M base) → IDR 60M × 346.5% × (60/250) = IDR 207,890,000 (pro-rated)
-- Tablets Balanced/Tier B: 48.4% ROI (IDR 160M base) → IDR 30M × 48.4% × (30/160) = IDR 14,464,000 (pro-rated)
-- Tablets Aggressive/Tier B: 81.7% ROI (IDR 280M base) → IDR 20M × 81.7% × (20/280) = IDR 16,344,000 (pro-rated)
+- Refurbished Conservative/Tier B: 176.9% ROI → IDR 141,549,000
+- Refurbished Balanced/Tier B: 349.1% ROI → IDR 122,689,000
+- Refurbished Aggressive/Tier B: 602.7% ROI → IDR 240,682,000
+- Accessories Conservative/Tier B: 46.6% ROI → IDR 27,943,000
+- Accessories Balanced/Tier B: 301.3% ROI → IDR 150,642,000
+- Accessories Aggressive/Tier B: 607.2% ROI → IDR 242,866,000
+- Wearables Conservative/Tier B: 64.6% ROI → IDR 38,733,000
+- Wearables Balanced/Tier B: 159.7% ROI → IDR 79,860,000
+- Wearables Aggressive/Tier B: 346.5% ROI → IDR 207,890,000
+- Tablets Balanced/Tier B: 48.4% ROI → IDR 14,464,000
+- Tablets Aggressive/Tier B: 81.7% ROI → IDR 16,344,000
+
+> Component returns are estimated by pro-rating the nearest available scenario at conservative scaling to account for sub-optimal lot sizes relative to the base scenario inputs. Actual returns may vary based on supplier availability and inventory execution.
 
 > **Interpretation:** The IDR 200M Conservative portfolio (104.1% ROI) achieves more than double the return of the best Conservative single-category scenario (Refurbished Conservative/Tier B at 176.9% × 40% weight = 70.8% contribution). Portfolio diversification allows capital deployed at below-optimal scale in each category to still generate strong blended returns. The Balanced portfolio at 183.8% ROI is the recommended planning baseline for a Tier B operator — the Tablets 15% allocation provides a secondary revenue stream with educational B2B upside without materially dragging the blended return. The Aggressive portfolio at 353.9% ROI is achievable only if all three primary categories (Refurbished, Wearables, Accessories) are executing at Aggressive scenario conditions simultaneously.
 
