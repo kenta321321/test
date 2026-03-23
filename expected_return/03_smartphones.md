@@ -310,6 +310,7 @@ Tier A wholesale.
 | POCO X6 Pro | 2 | IDR 5,250,000 | IDR 10,500,000 |
 | Samsung Galaxy S23 FE | 2 | IDR 7,000,000 | IDR 14,000,000 |
 | iPhone 14 | 2 | IDR 6,750,000 | IDR 13,500,000 |
+| Working capital reserve / rounding | — | — | −IDR 500,000 |
 | **TOTAL** | **9 units** | **Avg IDR 6,000,000** | **IDR 54,000,000** |
 
 > 9 units; avg COGS IDR 6,000,000; avg sell price IDR 7,229,000 (17% GM); 6 units/month at 45-day turn.
