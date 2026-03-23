@@ -302,9 +302,9 @@ Optimal Entry:          IDR 160,000,000 – IDR 250,000,000
 | Gross Margin % | 37% |
 | Monthly Gross Profit | IDR 19,577,000 |
 | Platform Fee (5.00%) | IDR 2,646,000 |
-| Shipping Cost (76 units/month × IDR 10,000) | IDR 756,000 |
+| Shipping Cost (75.6 units/month × IDR 10,000) | IDR 756,000 |
 | Returns Cost (3%) | IDR 1,587,000 |
-| Packaging Cost (76 units/month × IDR 2,000) | IDR 151,000 |
+| Packaging Cost (75.6 units/month × IDR 2,000) | IDR 151,000 |
 | **Monthly Net Profit** | **IDR 14,437,000** |
 | Break-Even (months) | **3.5 months** |
 | 6-Month Cumulative Net | IDR 86,622,000 |
@@ -341,7 +341,7 @@ Optimal Entry:          IDR 160,000,000 – IDR 250,000,000
 | Gross Margin % | 21% |
 | Monthly Gross Profit | IDR 8,861,000 |
 | Platform Fee (4.25%) | IDR 1,793,000 |
-| Shipping Cost (35 units/month × IDR 10,000) | IDR 352,000 |
+| Shipping Cost (35.2 units/month × IDR 10,000) | IDR 352,000 |
 | Returns Cost (3%) | IDR 1,266,000 |
 | Packaging Cost (35 units/month × IDR 2,000) | IDR 70,000 |
 | **Monthly Net Profit** | **IDR 5,380,000** |
@@ -382,9 +382,9 @@ Optimal Entry:          IDR 160,000,000 – IDR 250,000,000
 | Gross Margin % | 28% |
 | Monthly Gross Profit | IDR 31,111,000 |
 | Platform Fee (4.50%) | IDR 5,000,000 |
-| Shipping Cost (124 units/month × IDR 10,000) | IDR 1,235,000 |
+| Shipping Cost (123.5 units/month × IDR 10,000) | IDR 1,235,000 |
 | Returns Cost (3%) | IDR 3,333,000 |
-| Packaging Cost (124 units/month × IDR 2,000) | IDR 247,000 |
+| Packaging Cost (123.5 units/month × IDR 2,000) | IDR 247,000 |
 | **Monthly Net Profit** | **IDR 21,296,000** |
 | Break-Even (months) | **7.5 months** |
 | 6-Month Cumulative Net | IDR 127,776,000 |
@@ -429,7 +429,7 @@ Optimal Entry:          IDR 160,000,000 – IDR 250,000,000
 | Gross Margin % | 37% |
 | Monthly Gross Profit | IDR 97,884,000 |
 | Platform Fee (5.00%) | IDR 13,228,000 |
-| Shipping Cost (378 units/month × IDR 10,000) | IDR 3,779,000 |
+| Shipping Cost (377.9 units/month × IDR 10,000) | IDR 3,779,000 |
 | Returns Cost (3%) | IDR 7,937,000 |
 | Packaging Cost (378 units/month × IDR 2,000) | IDR 756,000 |
 | **Monthly Net Profit** | **IDR 72,184,000** |
