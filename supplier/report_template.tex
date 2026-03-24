@@ -1,0 +1,73 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[margin=1.5cm, top=2.5cm, bottom=2cm]{geometry}
+\usepackage{fontspec}
+\usepackage{calc}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[table]{xcolor}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{unicode-math}
+
+\definecolor{headerblue}{RGB}{41,65,122}
+
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\textcolor{headerblue}{\leftmark}}
+\fancyhead[R]{\small\textcolor{headerblue}{March 2026}}
+\fancyfoot[C]{\small\thepage}
+\fancyfoot[R]{\small\textcolor{gray}{Confidential}}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.3pt}
+
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries\color{headerblue}}{}{0em}{}[\vspace{-0.5em}\textcolor{headerblue}{\rule{\textwidth}{1pt}}]
+\titleformat{\subsection}{\large\bfseries\color{headerblue}}{}{0em}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\color{headerblue}}{}{0em}{}
+
+\usepackage[colorlinks=true, linkcolor=headerblue, urlcolor=headerblue]{hyperref}
+
+\setlist[itemize]{topsep=2pt, itemsep=1pt, parsep=0pt}
+\setlist[enumerate]{topsep=2pt, itemsep=1pt, parsep=0pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+$if(highlighting-macros)$
+$highlighting-macros$
+$endif$
+
+\begin{document}
+
+\begin{titlepage}
+\centering
+\vspace*{3cm}
+{\Huge\bfseries\textcolor{headerblue}{$title$}\par}
+\vspace{1cm}
+{\Large\textcolor{gray}{$subtitle$}\par}
+\vspace{2cm}
+{\large
+\begin{tabular}{rl}
+\textbf{Market:} & Greater Jakarta (Jabodetabek), Indonesia \\
+\textbf{Currency:} & IDR 16,000 / USD 1 \\
+\textbf{Date:} & March 2026 \\
+\textbf{Classification:} & Confidential \\
+\end{tabular}
+\par}
+\vfill
+{\small\textcolor{gray}{Indonesia Electronics Reseller Analysis | March 2026}\par}
+\end{titlepage}
+
+\tableofcontents
+\newpage
+
+$body$
+
+\end{document}
