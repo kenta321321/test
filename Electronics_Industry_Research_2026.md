@@ -89,23 +89,14 @@ The industry is undergoing its most consequential structural transition since th
 
 The consumer electronics market is not a single industry but a **layered ecosystem** where each layer creates demand for the layers above and below it:
 
-```
-┌─────────────────────────────────────────────────────────────────┐
-│  LAYER 5: DIGITAL SERVICES & SUBSCRIPTIONS                      │
-│  (iCloud, Google One, Samsung Care+, extended warranties)       │
-├─────────────────────────────────────────────────────────────────┤
-│  LAYER 4: ACCESSORIES & PERIPHERALS                             │
-│  (cases, earbuds, chargers, cables, screen protectors)          │
-├─────────────────────────────────────────────────────────────────┤
-│  LAYER 3: CONNECTED & COMPANION DEVICES                         │
-│  (smartwatches, TWS earbuds, AR glasses, smart home)            │
-├─────────────────────────────────────────────────────────────────┤
-│  LAYER 2: CORE COMPUTING DEVICES                                │
-│  (smartphones, laptops, tablets)                                │
-├─────────────────────────────────────────────────────────────────┤
-│  LAYER 1: SEMICONDUCTORS & COMPONENTS                           │
-│  (chips, displays, memory, batteries)                           │
-└─────────────────────────────────────────────────────────────────┘
+```mermaid
+graph BT
+    L1["LAYER 1 — Semiconductors & Components\n(chips, displays, memory, batteries)"]
+    L2["LAYER 2 — Core Computing Devices\n(smartphones, laptops, tablets)"]
+    L3["LAYER 3 — Connected & Companion Devices\n(smartwatches, TWS earbuds, AR glasses, smart home)"]
+    L4["LAYER 4 — Accessories & Peripherals\n(cases, earbuds, chargers, cables, screen protectors)"]
+    L5["LAYER 5 — Digital Services & Subscriptions\n(iCloud, Google One, Samsung Care+, extended warranties)"]
+    L1 --> L2 --> L3 --> L4 --> L5
 ```
 
 **Critical insight:** Each device sold creates downstream demand across all higher layers. A $1,000 iPhone purchase statistically triggers $300–500 in accessories, $100–200/year in services, and a 40% increased likelihood of purchasing a compatible wearable within 12 months.
@@ -145,15 +136,12 @@ The consumer electronics market is not a single industry but a **layered ecosyst
 
 ### 2.4 Industry Revenue Composition (2026 Global Estimate)
 
-```
-Consumer Electronics Revenue by Category (2026, ~USD 1.4T total)
-
-  Smartphones       ████████████████████████████░░░░  42%  ~$609B
-  Laptops/PCs       ████████████████████░░░░░░░░░░░░  20%  ~$293B
-  Refurbished       ████████████████████░░░░░░░░░░░░  20%  ~$293B
-  Accessories       ████████████░░░░░░░░░░░░░░░░░░░░   8%  ~$119B
-  Wearables         ██████░░░░░░░░░░░░░░░░░░░░░░░░░░   7%  ~$95B
-  Tablets           ████░░░░░░░░░░░░░░░░░░░░░░░░░░░░   5%  ~$65B
+```mermaid
+xychart-beta
+    title "Consumer Electronics Revenue by Category (2026, ~USD 1.4T total)"
+    x-axis ["Smartphones\n$609B", "Laptops/PCs\n$293B", "Refurbished\n$293B", "Accessories\n$119B", "Wearables\n$95B", "Tablets\n$65B"]
+    y-axis "Market Share (%)" 0 --> 50
+    bar [42, 20, 20, 8, 7, 5]
 ```
 
 ---
@@ -544,35 +532,17 @@ The transformation of wearables from **"lifestyle gadgets"** to **"personal heal
 
 ### 4.1 Full Value Chain Map
 
-```
-[RAW MATERIALS]
-Rare earth metals, silicon, lithium, cobalt, aluminum
-        ↓
-[COMPONENT MANUFACTURING]
-Chips (TSMC, Samsung, Intel) → Memory (Samsung, SK Hynix, Micron)
-Displays (Samsung Display, LG Display, BOE) → Cameras (Sony sensors)
-Batteries (CATL, BYD, Panasonic)
-        ↓
-[DEVICE ASSEMBLY]
-Foxconn, Pegatron, Wistron (Apple)
-BYD Electronics, Flex, Jabil (Android OEMs)
-        ↓
-[OEM BRAND LAYER]
-Apple, Samsung, Xiaomi, Dell, HP, Lenovo, ASUS, OPPO, Vivo
-(Product design, software, marketing, ecosystem management)
-        ↓
-[DISTRIBUTION]
-National distributors, regional wholesalers, brand-owned channels
-        ↓
-[RETAIL CHANNELS]
-Physical retail stores ←→ E-commerce platforms ←→ Social commerce
-Brand stores ←→ Carrier stores ←→ B2B direct
-        ↓
-[END CONSUMER]
-Individual consumer / SME / Enterprise / Government / Education
-        ↓
-[POST-SALE ECOSYSTEM]
-Accessories → Services → Repairs → Trade-in → Refurbished market
+```mermaid
+graph TD
+    A["RAW MATERIALS\nRare earth metals, silicon, lithium, cobalt, aluminum"]
+    B["COMPONENT MANUFACTURING\nChips (TSMC, Samsung, Intel) · Memory · Displays · Cameras · Batteries"]
+    C["DEVICE ASSEMBLY\nFoxconn · Pegatron · Wistron (Apple) · BYD Electronics · Flex · Jabil"]
+    D["OEM BRAND LAYER\nApple · Samsung · Xiaomi · Dell · HP · Lenovo · ASUS · OPPO · Vivo"]
+    E["DISTRIBUTION\nNational distributors · Regional wholesalers · Brand-owned channels"]
+    F["RETAIL CHANNELS\nPhysical retail ↔ E-commerce ↔ Social commerce · Brand stores · B2B"]
+    G["END CONSUMER\nIndividual · SME · Enterprise · Government · Education"]
+    H["POST-SALE ECOSYSTEM\nAccessories → Services → Repairs → Trade-in → Refurbished"]
+    A --> B --> C --> D --> E --> F --> G --> H
 ```
 
 ### 4.2 Value Chain Profit Distribution
@@ -674,14 +644,14 @@ Understanding who buys what — and why — is critical for product mix and mark
 
 **The consumer electronics purchase journey (2026 data):**
 
-```
-AWARENESS → CONSIDERATION → DECISION → PURCHASE → LOYALTY
-
-Awareness:    Social media (63%), YouTube reviews (51%), influencer (44%)
-Consideration: Hands-on store demo (38%), comparison websites (55%), peer recommendation (49%)
-Decision:     Price comparison (82%), warranty check (71%), brand trust (68%)
-Purchase:     Online (65%), physical store (35%)
-Loyalty:      After-sales service (most critical), ecosystem stickiness, software updates
+```mermaid
+graph LR
+    A["AWARENESS\nSocial media 63%\nYouTube reviews 51%\nInfluencer 44%"]
+    B["CONSIDERATION\nComparison sites 55%\nPeer rec 49%\nStore demo 38%"]
+    C["DECISION\nPrice compare 82%\nWarranty check 71%\nBrand trust 68%"]
+    D["PURCHASE\nOnline 65%\nPhysical store 35%"]
+    E["LOYALTY\nAfter-sales service\nEcosystem stickiness\nSoftware updates"]
+    A --> B --> C --> D --> E
 ```
 
 **Conversion triggers:**
@@ -767,28 +737,17 @@ Loyalty:      After-sales service (most critical), ecosystem stickiness, softwar
 
 ### 7.1 Overview
 
-```
-                    ┌─────────────────────┐
-                    │  THREAT OF NEW      │
-                    │  ENTRANTS           │
-                    │  ████░░░░░░  3/10   │
-                    │  (LOW)              │
-                    └──────────┬──────────┘
-                               │
-┌──────────────────┐           ↓           ┌──────────────────┐
-│ SUPPLIER POWER   │  ┌─────────────────┐  │  BUYER POWER     │
-│ ████████░░  8/10 │→ │   COMPETITIVE   │← │ ███████░░░  7/10 │
-│ (HIGH)           │  │   RIVALRY       │  │ (HIGH)           │
-└──────────────────┘  │ ██████████ 9/10 │  └──────────────────┘
-                      │ (VERY HIGH)     │
-                      └────────┬────────┘
-                               │
-                    ┌──────────↓──────────┐
-                    │  THREAT OF          │
-                    │  SUBSTITUTES        │
-                    │  █████░░░░░  5/10   │
-                    │  (MEDIUM)           │
-                    └─────────────────────┘
+```mermaid
+graph TD
+    TNE["THREAT OF NEW ENTRANTS\n3/10 — LOW"]
+    SP["SUPPLIER POWER\n8/10 — HIGH"]
+    CR(("COMPETITIVE RIVALRY\n9/10 — VERY HIGH"))
+    BP["BUYER POWER\n7/10 — HIGH"]
+    TS["THREAT OF SUBSTITUTES\n5/10 — MEDIUM"]
+    TNE --> CR
+    SP --> CR
+    BP --> CR
+    CR --> TS
 ```
 
 ### 7.2 Force 1 — Competitive Rivalry: 9/10 (VERY HIGH)
@@ -1074,33 +1033,37 @@ Loyalty:      After-sales service (most critical), ecosystem stickiness, softwar
 
 The BCG Growth-Share Matrix maps product categories by **market growth rate** (Y-axis) and **relative market share / business maturity** (X-axis) to guide investment decisions:
 
-```
-                    HIGH MARKET GROWTH RATE
-                            │
-   QUESTION MARKS           │           STARS
-   (Invest selectively)     │       (Invest aggressively)
-                            │
-   ●  AR Smart Glasses      │   ●  AI Laptops (Copilot+)
-   ●  Rollable Phones       │   ●  Foldable Smartphones
-   ●  Health Wearables      │   ●  AI Smartwatches
-      (medical-grade)       │   ●  TWS AI Earbuds
-   ●  Smart Clothing        │   ●  Wireless Chargers
-   ●  6G devices (pre-      │   ●  Gaming Laptops
-      commercial)           │
-────────────────────────────┼────────────────────────────
-  LOW MARKET SHARE          │         HIGH MARKET SHARE
-────────────────────────────┼────────────────────────────
-                            │
-   DOGS                     │       CASH COWS
-   (Minimize or exit)       │   (Manage for profitability)
-                            │
-   ●  Feature phones (dumb) │   ●  Standard Smartphones
-   ●  DVD/Blu-Ray players   │   ●  Mid-range Phones (vol)
-   ●  Basic USB-A cables    │   ●  Traditional Laptops
-   ●  Entry tablets (<$100) │   ●  Protective Cases
-   ●  Wired earphones       │   ●  Power Banks
-                            │   ●  Standard Tablets
-                    LOW MARKET GROWTH RATE
+```mermaid
+quadrantChart
+    title BCG Matrix — Portfolio Strategy
+    x-axis "Low Market Share" --> "High Market Share"
+    y-axis "Low Market Growth" --> "High Market Growth"
+    quadrant-1 Stars — Invest Aggressively
+    quadrant-2 Question Marks — Invest Selectively
+    quadrant-3 Dogs — Minimize or Exit
+    quadrant-4 Cash Cows — Manage for Profitability
+    AI Laptops Copilot+: [0.80, 0.85]
+    Foldable Smartphones: [0.75, 0.90]
+    AI Smartwatches: [0.70, 0.80]
+    TWS AI Earbuds: [0.65, 0.75]
+    Wireless Chargers: [0.60, 0.72]
+    Gaming Laptops: [0.62, 0.68]
+    AR Smart Glasses: [0.25, 0.90]
+    Rollable Phones: [0.20, 0.85]
+    Health Wearables: [0.30, 0.80]
+    Smart Clothing: [0.15, 0.75]
+    6G Devices: [0.10, 0.70]
+    Feature Phones: [0.20, 0.18]
+    DVD Blu-Ray Players: [0.10, 0.10]
+    Basic USB-A Cables: [0.25, 0.12]
+    Entry Tablets: [0.30, 0.20]
+    Wired Earphones: [0.18, 0.15]
+    Standard Smartphones: [0.85, 0.32]
+    Mid-range Phones: [0.80, 0.27]
+    Traditional Laptops: [0.75, 0.22]
+    Protective Cases: [0.90, 0.35]
+    Power Banks: [0.70, 0.30]
+    Standard Tablets: [0.65, 0.28]
 ```
 
 ### 10.2 Strategic Actions by Quadrant
@@ -1179,30 +1142,24 @@ The BCG Growth-Share Matrix maps product categories by **market growth rate** (Y
 ### 11.3 Revenue Model — Mid-Size Electronics Business (USD 5M Annual Revenue)
 
 **Scenario A: Hardware-Focused (Status Quo)**
-```
-REVENUE MIX:
-├── Smartphones (standard mix): 55%   → $2.75M revenue @ 12% GM = $330K profit
-├── Laptops: 25%                      → $1.25M revenue @ 15% GM = $187K profit
-├── Tablets: 10%                      → $500K revenue @ 13% GM = $65K profit
-├── Accessories: 8%                   → $400K revenue @ 30% GM = $120K profit
-└── Wearables: 2%                     → $100K revenue @ 18% GM = $18K profit
-──────────────────────────────────────────────────────────────────────
-TOTAL:                                → $5.0M revenue, $720K gross profit
-Blended Gross Margin:                                              14.4%
+```mermaid
+pie title Scenario A — Revenue Mix (Hardware-Focused, $5M · Blended GM: 14.4%)
+    "Smartphones 12% GM → $330K profit" : 55
+    "Laptops 15% GM → $187K profit" : 25
+    "Tablets 13% GM → $65K profit" : 10
+    "Accessories 30% GM → $120K profit" : 8
+    "Wearables 18% GM → $18K profit" : 2
 ```
 
 **Scenario B: Optimized Portfolio (Recommended)**
-```
-REVENUE MIX:
-├── AI Phones + Foldables: 30%        → $1.5M revenue @ 15% GM = $225K profit
-├── AI Laptops + Gaming: 20%          → $1.0M revenue @ 18% GM = $180K profit
-├── Accessories (wide range): 25%     → $1.25M revenue @ 42% GM = $525K profit
-├── Wearables (AI focus): 12%         → $600K revenue @ 25% GM = $150K profit
-├── Certified Refurbished: 8%         → $400K revenue @ 45% GM = $180K profit
-└── After-sales services: 5%         → $250K revenue @ 60% GM = $150K profit
-──────────────────────────────────────────────────────────────────────
-TOTAL:                                → $5.0M revenue, $1.41M gross profit
-Blended Gross Margin:                                              28.2%
+```mermaid
+pie title Scenario B — Revenue Mix (Optimized Portfolio, $5M · Blended GM: 28.2%)
+    "AI Phones + Foldables 15% GM → $225K profit" : 30
+    "AI Laptops + Gaming 18% GM → $180K profit" : 20
+    "Accessories 42% GM → $525K profit" : 25
+    "Wearables AI 25% GM → $150K profit" : 12
+    "Certified Refurbished 45% GM → $180K profit" : 8
+    "After-sales Services 60% GM → $150K profit" : 5
 ```
 
 **Difference:** Same USD 5M revenue. Scenario B generates **$690K more gross profit annually** — nearly double Scenario A — purely through product mix optimization.
@@ -1382,22 +1339,25 @@ Southeast Asia (population 680 million, ~$3.9T GDP) is the **highest-opportunity
 
 The global electronics supply chain is dangerously concentrated:
 
-```
-SEMICONDUCTOR DEPENDENCY MAP (2026):
+```mermaid
+graph LR
+    iP16["iPhone 16"] --> A18["Apple A18 Pro"]
+    MB4["MacBook M4"] --> M4["Apple M4"]
+    GS25a["Galaxy S25"] --> SD8E["Snapdragon 8E"]
+    GS25b["Galaxy S25 alt"] --> Ex2500["Exynos 2500"]
+    Xi15["Xiaomi 15"] --> SD8E
+    OFX8["OPPO Find X8"] --> D9400["Dimensity 9400"]
+    AIPC["AI PC Intel"] --> CU200["Core Ultra 200"]
 
-   DEVICE          CHIP MAKER         FOUNDRY
-   ──────────────────────────────────────────────
-   iPhone 16       Apple A18 Pro   →  TSMC 3nm
-   MacBook M4      Apple M4        →  TSMC 3nm
-   Galaxy S25      Snapdragon 8E   →  TSMC 4nm
-   Galaxy S25      Exynos 2500     →  Samsung 3GAP
-   Xiaomi 15       Snapdragon 8E   →  TSMC 4nm
-   OPPO Find X8    Dimensity 9400  →  TSMC 3nm
-   AI PC (Intel)   Core Ultra 200  →  TSMC/Intel
+    A18 --> TSMC3[("⚠️ TSMC 3nm")]
+    M4 --> TSMC3
+    D9400 --> TSMC3
+    SD8E --> TSMC4[("⚠️ TSMC 4nm")]
+    Ex2500 --> SAM["Samsung 3GAP"]
+    CU200 --> TSMCI["TSMC / Intel"]
 
-   ⚠️  TSMC manufactures chips for virtually all
-       premium devices globally. A Taiwan disruption
-       = global electronics shortage within 3 months.
+    style TSMC3 fill:#ff6b6b,color:#fff
+    style TSMC4 fill:#ff6b6b,color:#fff
 ```
 
 **2026 specific supply constraints:**

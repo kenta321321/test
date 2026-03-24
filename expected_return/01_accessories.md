@@ -85,21 +85,13 @@ This analysis covers all six sub-categories listed above: phone cases, screen pr
 
 **[GO]**
 
-```
-Minimum Viable Entry:   IDR 5,000,000
-  → 50 phone cases (avg IDR 20,000 COGS each)  = IDR 1,000,000
-  → 50 screen protectors (avg IDR 12,000 each) = IDR 600,000
-  → 20 cables/adapters (avg IDR 8,000 each)    = IDR 160,000
-  → Platform fees + packaging float            = IDR 240,000
-  → Working capital reserve                   = IDR 3,000,000
-
-This level is cash-flow break-even within 4–6 months.
-Suitable for first-time resellers testing the category.
-
-Optimal Entry:          IDR 15,000,000 – IDR 20,000,000
-  Enables multi-SKU range covering all 6 sub-categories.
-  Higher diversification lowers dependence on any single
-  phone model's case demand.
+```mermaid
+pie title Tier A — Capital Allocation (Minimum Viable: IDR 5,000,000)
+    "Phone Cases 50 pcs" : 1000000
+    "Screen Protectors 50 pcs" : 600000
+    "Cables/Adapters 20 pcs" : 160000
+    "Platform Fees + Packaging" : 240000
+    "Working Capital Reserve" : 3000000
 ```
 
 **Tier A Supplier Sources:**
@@ -123,24 +115,22 @@ Optimal Entry:          IDR 15,000,000 – IDR 20,000,000
 
 **[GO]**
 
-```
-Minimum Viable Entry:   IDR 80,000,000
-  → Enables direct import from 1688.com / Alibaba via
-    freight-forwarding agent (e.g., Forwarder Jakarta,
-    Kargo, or specialist 1688 agents based in Guangzhou)
-  → Access to private-label packaging printed with your
-    own brand name/logo
-  → Bulk pricing yields 30–40% lower COGS vs Tier A
-    domestic wholesale
-  → Minimum container/consolidation load typically
-    IDR 30–50M per shipment; IDR 80M provides two
-    buying cycles before first revenue return
-
-Optimal Entry:          IDR 150,000,000 – IDR 200,000,000
-  Full 6-category SKU range with multiple variants per
-  category. Private label branding enabled at this scale.
-  At IDR 200M+ the private-label margin (50–65% GM)
-  becomes the primary profit driver.
+```mermaid
+graph TD
+    MIN["TIER B — MINIMUM VIABLE ENTRY: IDR 80,000,000"]
+    OPT["OPTIMAL ENTRY: IDR 150M – IDR 200M"]
+    A["Direct import via 1688.com / Alibaba
+freight-forwarding agent"]
+    B["Private-label packaging
+at own brand name/logo"]
+    D["30–40% lower COGS vs Tier A domestic wholesale
+Two buying cycles before first revenue return"]
+    E["Full 6-category SKU range
+Multiple variants per category"]
+    F["Private-label GM 50–65%
+Primary profit driver at IDR 200M+"]
+    MIN --> A & B & D
+    OPT --> E & F
 ```
 
 **Tier B Supplier Sources:**
@@ -639,58 +629,30 @@ Mobile accessories is the **recommended starting category** for any Indonesia-ba
 
 ### Tier A: [GO]
 
-```
-Verdict:        GO
-
-Minimum entry: IDR 5,000,000 (viable; cases + screen protectors only)
-Optimal entry: IDR 15,000,000 – IDR 20,000,000 (full multi-SKU range)
-
-Rationale:
-- Lowest entry barrier of all 6 electronics reseller categories.
-- No IMEI registration, no brand authorization required for white-label.
-- Profitable at IDR 5M entry; full capital recovery in 18 months worst case,
-  5 months base case, 2.5 months best case.
-- Ideal first product for new resellers: low per-unit risk, fast feedback loop,
-  teachable SEO and content creation skills that transfer to all future categories.
-- Start with cases + screen protectors; add power banks in month 2; add TWS
-  earbuds and wireless chargers in month 3 as cash flow allows.
-- TikTok Shop entry in month 2 is strongly recommended — organic reach
-  compounds month-over-month and costs only time, not capital.
-
-Risk: LOW (max 15% capital loss; realistic worst case still cash-positive)
+```mermaid
+graph LR
+    V(["VERDICT: GO — Tier A Accessories"])
+    E["Min: IDR 5M · Optimal: IDR 15–20M"]
+    R["Risk: LOW — max 15% capital loss"]
+    K["Lowest entry barrier of all 6 categories
+Break-even: 2.5–18 months"]
+    V --> E & R & K
+    style V fill:#16a34a,color:#fff
 ```
 
 ---
 
 ### Tier B: [GO]
 
-```
-Verdict:        GO
-
-Minimum entry: IDR 80,000,000 (1688 import viable; first shipment + working capital)
-Optimal entry: IDR 150,000,000 – IDR 200,000,000 (full range + private label)
-
-Rationale:
-- Import route via 1688 / Alibaba unlocks 30–40% COGS reduction vs domestic
-  wholesale, transforming blended GM from ~33% (conservative domestic) to
-  ~40–53% at equivalent pricing tiers.
-- Private-label packaging opportunity becomes viable at IDR 100M+; at IDR 200M+
-  it becomes the primary margin driver with GM of 50–65% achievable.
-- Strongest long-term margin play of all 6 categories for the IDR 100–500M
-  capital range.
-- Tier B base case (~IDR 301M 12M net) provides capital for year 2 expansion
-  into adjacent high-margin categories (TWS earbuds with own brand, refurbished
-  devices, laptop accessories).
-- Shopee Mall application becomes viable at this scale; Mall status provides
-  15–25% higher conversion rate and protected listing positioning.
-
-Risk: LOW-MEDIUM (max 15% capital loss on accessories; import logistics adds
-      complexity; currency risk manageable with monthly repricing discipline)
-
-Private-label milestone: At IDR 200M+ deployed capital with 12+ months of
-sales data, apply for Shopee/Tokopedia official brand registration with your
-private-label brand. This unlocks brand protection, lower return abuse, and
-reduced counterfeit exposure — permanently improving unit economics.
+```mermaid
+graph LR
+    V(["VERDICT: GO — Tier B Accessories"])
+    E["Min: IDR 80M · Optimal: IDR 150–200M"]
+    R["Risk: LOW-MEDIUM — max 15% capital loss"]
+    K["Import route: 30–40% COGS reduction
+Private-label GM: 50–65%"]
+    V --> E & R & K
+    style V fill:#16a34a,color:#fff
 ```
 
 ---

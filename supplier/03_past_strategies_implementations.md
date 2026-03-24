@@ -185,23 +185,12 @@
 
 ### Growth Trajectory Visualization
 
-```
-Revenue Estimate (IDR Billions/Year)
-
-300 ┤                                              ████
-250 ┤                                         █████████
-200 ┤                                    ██████████████
-150 ┤                               █████████████████
-100 ┤                          ██████████████████████
- 80 ┤                     █████████████████████████
- 50 ┤                ██████████████████████████████
- 30 ┤           █████████████████████████████████
- 15 ┤      ██████████████████████████████████████
- 10 ┤ █████████████████████████████████████████
-  3 ┤██████████████████████████████████████████
-    └──────────────────────────────────────────────
-     2006  2010   2014   2018  2020 2022  2024 2026
-     Phase 1       Phase 2     Phase 3    Phase 4
+```mermaid
+xychart-beta
+    title "Sinar Mutiara Cell — Estimated Revenue (IDR Billions/Year)"
+    x-axis ["2006\nPhase 1", "2010\nPhase 1", "2014\nPhase 2", "2018\nPhase 2", "2020\nPhase 3", "2022\nPhase 3", "2024\nPhase 4", "2026\nPhase 4"]
+    y-axis "Revenue (IDR Billions)" 0 --> 320
+    bar [3, 10, 15, 30, 50, 80, 150, 300]
 ```
 
 ---
@@ -445,23 +434,12 @@ The TikTok Shop ban of 2023 and subsequent fee escalations across all platforms 
 
 ### 7.4 Reseller Pain Points (From McKinsey Research)
 
-```
-Top 5 Reseller Challenges (Indonesia E-Commerce):
-
-1. Narrow margins                        ██████████████████████████  85%
-   (Platform fees + competition erode profitability)
-
-2. Minimal visibility into demand        ████████████████████████    78%
-   (No data on what's selling, at what price, in which region)
-
-3. Erratic social commerce performance   ██████████████████████      72%
-   (Algorithm changes destroy sales overnight)
-
-4. Poor understanding of pricing         ████████████████████        65%
-   (Don't know optimal price points for their market)
-
-5. Limited working capital               ██████████████████          60%
-   (Can't scale because they can't finance inventory)
+```mermaid
+xychart-beta
+    title "Top 5 Reseller Challenges (Indonesia E-Commerce)"
+    x-axis ["Narrow Margins\n(platform fees erode profit)", "Demand Visibility\n(no data on what sells)", "Social Commerce\n(algorithm volatility)", "Pricing Knowledge\n(suboptimal price points)", "Working Capital\n(can't finance inventory)"]
+    y-axis "% of Resellers Reporting" 0 --> 100
+    bar [85, 78, 72, 65, 60]
 ```
 
 ---
@@ -476,48 +454,28 @@ The Kraljic Matrix (Peter Kraljic, Harvard Business Review, 1983) segments purch
 
 ### 8.2 Application to Electronics Reseller Sourcing
 
-```
-                         HIGH PROFIT IMPACT
-                               │
-            ┌──────────────────┼──────────────────┐
-            │                  │                  │
-            │   LEVERAGE       │   STRATEGIC      │
-            │   ITEMS          │   ITEMS          │
-            │                  │                  │
-            │  • Generic phone │  • Refurbished   │
-            │    cases         │    iPhones       │
-            │  • Screen        │  • Samsung S-    │
-            │    protectors    │    series        │
-            │  • USB cables    │  • Branded       │
-            │  • Power banks   │    accessories   │
-            │                  │    (Anker/Ugreen)│
-            │  Strategy:       │  Strategy:       │
-            │  EXPLOIT         │  PARTNER         │
-            │  (maximize       │  (build deep     │
-            │   competition)   │   relationships) │
-            │                  │                  │
-LOW SUPPLY ─┼──────────────────┼──────────────────┤ HIGH SUPPLY
-RISK        │                  │                  │  RISK
-            │   NON-CRITICAL   │   BOTTLENECK     │
-            │   ITEMS          │   ITEMS          │
-            │                  │                  │
-            │  • Packaging     │  • Refurbished   │
-            │    materials     │    iPhone 15 Pro  │
-            │  • Labels/       │    Grade A       │
-            │    stickers      │  • Specific      │
-            │  • Bubble wrap   │    repair parts  │
-            │  • Thank-you     │    (LCD screens) │
-            │    cards         │  • Japan-sourced  │
-            │                  │    premium units  │
-            │  Strategy:       │  Strategy:       │
-            │  SIMPLIFY        │  SECURE          │
-            │  (automate,      │  (guarantee      │
-            │   reduce effort) │   supply, build  │
-            │                  │   buffer stock)  │
-            │                  │                  │
-            └──────────────────┼──────────────────┘
-                               │
-                         LOW PROFIT IMPACT
+```mermaid
+quadrantChart
+    title Kraljic Matrix — Electronics Sourcing Categories
+    x-axis "Low Supply Risk" --> "High Supply Risk"
+    y-axis "Low Profit Impact" --> "High Profit Impact"
+    quadrant-1 Strategic Items — PARTNER
+    quadrant-2 Leverage Items — EXPLOIT
+    quadrant-3 Non-Critical Items — SIMPLIFY
+    quadrant-4 Bottleneck Items — SECURE
+    Refurbished iPhones: [0.75, 0.85]
+    Samsung S-series: [0.70, 0.80]
+    Branded Accessories Anker/Ugreen: [0.65, 0.75]
+    Generic Cases: [0.22, 0.75]
+    Screen Protectors: [0.18, 0.70]
+    USB Cables: [0.15, 0.65]
+    Power Banks: [0.20, 0.68]
+    Packaging Materials: [0.20, 0.20]
+    Labels and Stickers: [0.15, 0.15]
+    Bubble Wrap: [0.18, 0.18]
+    iPhone 15 Pro Grade A: [0.80, 0.32]
+    LCD Screens: [0.75, 0.25]
+    Japan Premium Units: [0.85, 0.28]
 ```
 
 ### 8.3 Strategy by Quadrant
@@ -787,13 +745,14 @@ These changes will not reverse. Any strategy built on the assumption they will i
 
 #### The Supplier Relationship Lifecycle
 
-```
-ONBOARDING → STABILIZATION → GROWTH → MATURITY → REVIEW/RENEWAL
-
-Month 1–3:     Small orders, building trust, learning processes
-Month 4–6:     Increasing volume, negotiating better terms
-Month 7–12:    Stable relationship, predictable ordering pattern
-Month 12+:     Formal review, renegotiate terms, assess alternatives
+```mermaid
+graph LR
+    A["ONBOARDING\nMonth 1–3\nSmall orders, building trust\nlearning processes"]
+    B["STABILIZATION\nMonth 4–6\nIncreasing volume\nnegotiating better terms"]
+    C["GROWTH\nMonth 7–12\nStable relationship\npredictable ordering"]
+    D["MATURITY\nMonth 12+\nFormal review\nrenegotiate terms"]
+    E["REVIEW / RENEWAL\nAssess alternatives\nconfirm or replace"]
+    A --> B --> C --> D --> E
 ```
 
 #### Relationship Maintenance Actions

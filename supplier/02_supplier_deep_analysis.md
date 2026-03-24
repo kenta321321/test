@@ -56,20 +56,17 @@
 
 ### 1.3 Indonesia Used/Refurbished Smartphone Market Structure
 
-```
-Total addressable market (TAM): ~USD 2.0B (2025E) / ~IDR 32 Trillion
-
-├── Informal C2C (Facebook Marketplace, OLX, WhatsApp)    ~55–60%    ~IDR 17.6–19.2T
-│   └── Ungraded, no warranty, peer-to-peer
-│
-├── Semi-formal (ITC Roxy Mas, PGC, trade-in dealers)     ~25–30%    ~IDR 8.0–9.6T
-│   └── Loose grading, short warranty (3–7 days), in-person
-│
-├── Certified reseller (Sinar Mutiara, Jagofon, etc.)     ~8–12%     ~IDR 2.6–3.8T
-│   └── Formal grading, 7–30 day warranty, QC process
-│
-└── Brand-certified (Samsung Certified Re-Newed, etc.)    ~3–5%      ~IDR 1.0–1.6T
-    └── Official program, full warranty, highest ASP
+```mermaid
+graph TD
+    TAM["Indonesia Used/Refurbished Smartphone Market\nTAM: ~USD 2.0B / IDR 32 Trillion (2025E)"]
+    C1["Informal C2C\n(Facebook Marketplace, OLX, WhatsApp)\n55–60% · ~IDR 17.6–19.2T\nUngraded, no warranty, peer-to-peer"]
+    C2["Semi-formal\n(ITC Roxy Mas, PGC, trade-in dealers)\n25–30% · ~IDR 8.0–9.6T\nLoose grading, short warranty 3–7 days"]
+    C3["Certified Reseller\n(Sinar Mutiara, Jagofon, etc.)\n8–12% · ~IDR 2.6–3.8T\nFormal grading, 7–30 day warranty, QC process"]
+    C4["Brand-Certified\n(Samsung Certified Re-Newed, etc.)\n3–5% · ~IDR 1.0–1.6T\nOfficial program, full warranty, highest ASP"]
+    TAM --> C1
+    TAM --> C2
+    TAM --> C3
+    TAM --> C4
 ```
 
 ### 1.4 Jakarta Wholesale Electronics — Total Addressable Flow
@@ -267,18 +264,23 @@ Where:
 
 ### 4.3 Scorecard Interpretation
 
-```
-Tier 1 (Score 7.5+):  Strategic partners — primary suppliers for core categories
-  → Sinar Mutiara Cell (7.82) — refurbished phones/electronics
-  → Mirage Indonesia (7.57) — branded accessories (Ugreen/Anker)
-  → PT. Visindo Global (7.52) — Ugreen master dealer
-
-Tier 2 (Score 6.5–7.49): Reliable alternatives — secondary/backup suppliers
-  → Jagofon (7.05) — certified smartphones (premium segment)
-  → Toko Pusat Gadget (6.97) — diversified refurbished electronics
-
-Tier 3 (Score <6.5): Tactical only — use for specific needs, not as primary
-  → Direct ITC Roxy Mas (5.68) — lowest unit cost but high risk/time
+```mermaid
+graph TD
+    T1["TIER 1 — Strategic Partners (Score 7.5+)\nPrimary suppliers for core categories"]
+    T2["TIER 2 — Reliable Alternatives (Score 6.5–7.49)\nSecondary / backup suppliers"]
+    T3["TIER 3 — Tactical Only (Score below 6.5)\nUse for specific needs, not primary"]
+    S1["Sinar Mutiara Cell\nScore: 7.82\nRefurbished phones/electronics"]
+    S2["Mirage Indonesia\nScore: 7.57\nBranded accessories (Ugreen/Anker)"]
+    S3["PT. Visindo Global\nScore: 7.52\nUgreen master dealer"]
+    S4["Jagofon\nScore: 7.05\nCertified smartphones — premium segment"]
+    S5["Toko Pusat Gadget\nScore: 6.97\nDiversified refurbished electronics"]
+    S6["Direct ITC Roxy Mas\nScore: 5.68\nLowest unit cost but high risk/time"]
+    T1 --> S1
+    T1 --> S2
+    T1 --> S3
+    T2 --> S4
+    T2 --> S5
+    T3 --> S6
 ```
 
 ---
@@ -657,46 +659,30 @@ vs. Domestic COGS (Tokopedia Grosir):          IDR     12,000/unit
 
 ### 11.1 Price vs. Quality Matrix
 
-```
-                        HIGH QUALITY
-                            │
-                   Jagofon  │  Samsung Certified
-                     (7.8)  │  Re-Newed (8.5)
-                            │
-                            │
-         Sinar Mutiara Cell │  Mirage Indonesia
-              (8.0)         │       (8.0)
-                            │
-LOW PRICE ──────────────────┼────────────────── HIGH PRICE
-                            │
-    Toko Pusat Gadget       │
-         (6.4)              │
-                            │
-    Direct ITC Roxy Mas     │
-         (5.8)              │
-                            │
-                        LOW QUALITY
+```mermaid
+quadrantChart
+    title Supplier Positioning — Price vs Quality
+    x-axis "Low Price" --> "High Price"
+    y-axis "Low Quality" --> "High Quality"
+    Jagofon 7.8: [0.35, 0.78]
+    Samsung Certified Re-Newed 8.5: [0.72, 0.85]
+    Sinar Mutiara Cell 8.0: [0.28, 0.62]
+    Mirage Indonesia 8.0: [0.65, 0.62]
+    Toko Pusat Gadget 6.4: [0.25, 0.35]
+    Direct ITC Roxy Mas 5.8: [0.18, 0.22]
 ```
 
 ### 11.2 Volume Capacity vs. Margin Matrix
 
-```
-                        HIGH MARGIN (>40%)
-                            │
-   ITC Roxy Mas Lt.4        │
-   (Accessories: 70%+)      │
-                            │
-                            │
-                            │  Sinar Mutiara Cell
-                            │  (36% on phones,
-                            │   but scales to 500+/mo)
-LOW VOLUME ─────────────────┼────────────────── HIGH VOLUME
-                            │
-   Jagofon                  │
-   (30%, limited to ~30/mo) │  PT. DGI
-                            │  (15–30%, very high volume)
-                            │
-                        LOW MARGIN (<30%)
+```mermaid
+quadrantChart
+    title Supplier Positioning — Volume Capacity vs Margin
+    x-axis "Low Volume" --> "High Volume"
+    y-axis "Low Margin" --> "High Margin"
+    ITC Roxy Mas Accessories 70pct+: [0.22, 0.85]
+    Sinar Mutiara Cell 36pct: [0.80, 0.70]
+    Jagofon 30pct: [0.28, 0.55]
+    PT. DGI 15-30pct: [0.85, 0.30]
 ```
 
 ### 11.3 Supplier Positioning Summary

@@ -80,29 +80,12 @@ Despite competition, wearables offer a strong mid-tier opportunity: the gap betw
 
 **[Go]**
 
-```
-Minimum Viable Entry:   IDR 20,000,000
-  → Enables a focused single-sub-segment entry or a slim
-    multi-sub-segment start:
-      Option A (Fitness Tracker Focus):
-        20 Xiaomi Mi Band 8 @ IDR 280,000 COGS = IDR 5,600,000
-        15 Huawei Band 8 @ IDR 320,000 COGS   = IDR 4,800,000
-        10 Fitbit Inspire 3 @ IDR 480,000 COGS = IDR 4,800,000
-        Working capital reserve               = IDR 4,800,000
-        TOTAL                                 = IDR 20,000,000
-
-      Option B (TWS + Tracker Mix):
-        8 Samsung Galaxy Buds 3 @ IDR 600,000  = IDR 4,800,000
-        6 Sony WF-1000XM5 @ IDR 1,800,000      = IDR 10,800,000
-        10 Xiaomi Mi Band 8 @ IDR 280,000      = IDR 2,800,000
-        Working capital reserve               = IDR 1,600,000
-        TOTAL                                 = IDR 20,000,000
-
-Optimal Entry:          IDR 30,000,000 – IDR 50,000,000
-  Enables a balanced multi-sub-segment range covering all
-  3 wearables sub-segments with meaningful depth per SKU.
-  At IDR 50M with aggressive TWS mix, monthly revenues
-  exceed IDR 50M at 45-day turn (Scenario 3 figures).
+```mermaid
+pie title Tier A — Capital Allocation (Minimum Viable: IDR 20,000,000) — Option A: Fitness Trackers
+    "Xiaomi Mi Band 8 × 20 units" : 5600000
+    "Huawei Band 8 × 15 units" : 4800000
+    "Fitbit Inspire 3 × 10 units" : 4800000
+    "Working Capital Reserve" : 4800000
 ```
 
 **Minimum SKU Requirement (Tier A):** 4–6 SKUs across all 3 sub-segments
@@ -127,24 +110,11 @@ Optimal Entry:          IDR 30,000,000 – IDR 50,000,000
 
 **[Go]**
 
-```
-Minimum Viable Entry:   IDR 100,000,000
-  → Enables structured multi-sub-segment inventory with
-    meaningful depth per SKU:
-      20 Apple Watch SE (2nd gen) @ IDR 2,200,000 = IDR 44,000,000
-      30 Samsung Galaxy Watch 6 @ IDR 1,600,000   = IDR 48,000,000
-      Working capital reserve                    = IDR 8,000,000
-      TOTAL                                      = IDR 100,000,000
-
-Optimal Entry:          IDR 160,000,000 – IDR 250,000,000
-  Full 3-sub-segment coverage with premium TWS earbuds
-  over-weighted for margin optimisation. At IDR 250M
-  with aggressive TWS mix:
-      40 AirPods Pro 2 @ IDR 2,500,000            = IDR 100,000,000
-      80 Sony WF-1000XM5 @ IDR 1,800,000          = IDR 144,000,000
-      Working capital reserve                    = IDR 6,000,000
-      TOTAL                                      = IDR 250,000,000
-  This mix targets the 37% blended GM at 45-day turn.
+```mermaid
+pie title Tier B — Capital Allocation (Minimum Viable: IDR 100,000,000)
+    "Apple Watch SE 2nd gen × 20 units" : 44000000
+    "Samsung Galaxy Watch 6 × 30 units" : 48000000
+    "Working Capital Reserve" : 8000000
 ```
 
 **Minimum SKU Requirement (Tier B):** 8–12 SKUs covering all 3 sub-segments
@@ -716,73 +686,30 @@ Wearables represent a strong opportunity for Indonesia-based resellers in 2026: 
 
 ### Tier A: [Go]
 
-```
-Verdict:        GO
-
-Minimum entry: IDR 20,000,000 (fitness tracker + TWS focus; 4–6 SKUs)
-Optimal entry: IDR 30,000,000 – IDR 50,000,000 (balanced/aggressive 3-sub-segment mix)
-
-Rationale:
-- Accessible entry point: a IDR 280,000 Xiaomi Mi Band requires only
-  70 units at IDR 20M capital (at 20% COGS allocation), manageable
-  for a first-time reseller testing sourcing and listing discipline.
-- High-margin TWS earbuds are the fastest path to strong returns at
-  Tier A: 5–8 Sony WF or AirPods Pro units can drive IDR 5–8M
-  monthly revenue at 37%+ GM before any smartwatch allocation.
-- TikTok Shop is especially powerful for wearables at this tier —
-  demo content is low-cost to produce (show the product on your wrist),
-  organically viral, and directly shoppable. A single TikTok comparison
-  video can generate a week of revenue in 48 hours.
-- Break-even ranges from 3.5 months (Aggressive) to 18.6 months
-  (Conservative); the Balanced scenario at 7.5 months is the realistic
-  target for a first-year multi-sub-segment seller.
-- Tier A capital is sufficient to test all 3 sub-segments simultaneously
-  and identify which drives the best return for your specific city,
-  audience, and content style before committing to Tier B scale.
-
-Risk: LOW-MEDIUM (max 25% capital loss = IDR 7.5M at Balanced tier;
-      diversified across 3 sub-segments; genuine branded inventory
-      liquidates at 80–90 cents on IDR cost)
+```mermaid
+graph LR
+    V(["VERDICT: GO — Tier A Wearables"])
+    E["Min: IDR 20M · Optimal: IDR 30–50M"]
+    R["Risk: LOW-MEDIUM — max 25% capital loss"]
+    K["Break-even: 3.5–18.6M · TikTok demo content is high-leverage
+Test all 3 sub-segments at Tier A before scaling"]
+    V --> E & R & K
+    style V fill:#16a34a,color:#fff
 ```
 
 ---
 
 ### Tier B: [Go]
 
-```
-Verdict:        GO
-
-Minimum entry: IDR 100,000,000 (structured multi-sub-segment; authorised
-               distributor relationships; 8–12 SKUs)
-Optimal entry: IDR 160,000,000 – IDR 250,000,000 (full range + TWS-dominant
-               aggressive mix for maximum margin return)
-
-Rationale:
-- Scale enables authorised distributor relationships, unlocking genuine
-  brand positioning (Garansi Resmi) that justifies a 5–10% pricing
-  premium over gray-market and counterfeit alternatives — a premium
-  that is increasingly valuable as buyers become more sophisticated.
-- TWS earbuds at Tier B scale (40–60% of IDR 250M COGS = IDR 100–150M
-  in AirPods/Sony WF inventory) deliver IDR 866M+ 12-month net at
-  37% GM and 45-day turn — the highest-value wearables play at any
-  capital tier.
-- Shopee Mall / Tokopedia Mall application becomes viable at 6+ months
-  operating history with high ratings; Mall status is the single most
-  impactful trust signal for wearables buyers spending IDR 1.5M–5M
-  on a smartwatch purchase and provides 15–25% conversion rate uplift.
-- Tier B scale enables bundle deals with authorised distributors
-  (Apple Watch + AirPods bundled COGS discounts; Samsung Galaxy Watch
-  + Galaxy Buds ecosystem bundles) — a category-unique margin lever
-  not available at Tier A.
-- Year 2 at IDR 250M Tier B generates IDR 866M+ net, providing capital
-  for a dedicated TikTok content team, a Jakarta show-unit display
-  point, or lateral expansion into laptop accessories and tablets
-  (same channel infrastructure, adjacent product knowledge).
-
-Risk: MEDIUM (max 25% capital loss = IDR 40M at Balanced tier;
-      mitigated by diversified 3-sub-segment portfolio and brand
-      equity of genuine Apple/Samsung/Sony/Xiaomi inventory;
-      currency risk manageable with monthly repricing discipline)
+```mermaid
+graph LR
+    V(["VERDICT: GO — Tier B Wearables"])
+    E["Min: IDR 100M · Optimal: IDR 160–250M"]
+    R["Risk: MEDIUM — max 25% capital loss"]
+    K["TWS-dominant mix: IDR 866M+ 12M net at IDR 250M Aggressive
+Authorised distributor + Garansi Resmi premium"]
+    V --> E & R & K
+    style V fill:#16a34a,color:#fff
 ```
 
 ---

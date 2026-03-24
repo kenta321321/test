@@ -371,36 +371,46 @@
 
 ### Decision Tree: Where to Source
 
-```
-START: What are you sourcing?
-│
-├── Refurbished Smartphones
-│   ├── Volume < 10 units/week → Sinar Mutiara Cell (entry package)
-│   ├── Volume 10-50 units/week → Sinar Mutiara Cell (premium) + Toko Pusat Gadget
-│   └── Volume 50+ units/week → Sinar Mutiara Cell (VIP) + direct ITC Roxy Mas Lt.2 multi-dealer
-│
-├── New Smartphones
-│   ├── Authorized/warranty needed → Erafone, Samsung Store, Xiaomi Store
-│   └── Competitive pricing → ITC Roxy Mas GF / ITC Cempaka Mas Lt.4
-│
-├── Accessories (Branded: Anker/Ugreen/Baseus)
-│   ├── Volume < 50 units → Mirage Indonesia (dropship/reseller)
-│   └── Volume 50+ units → PT. Visindo Global (master dealer terms)
-│
-├── Accessories (Generic/White-Label)
-│   ├── Local sourcing → ITC Roxy Mas Lt.4 or ITC Cempaka Mas Lt.4
-│   └── Import sourcing → 1688.com / Yiwu Market via freight forwarder
-│
-├── Laptops (Refurbished)
-│   ├── Any volume → Sinar Mutiara Cell or Toko Pusat Gadget
-│   └── Specific brand → Harco Mangga Dua (brand-specific dealers)
-│
-├── Laptops (New)
-│   └── Any volume → Harco Mangga Dua (Central PC, ASUS Store/MEGACOM)
-│
-└── Cameras / Drones
-    ├── Second-hand → Toko Pusat Gadget
-    └── New → Mall Ambassador / Ratu Plaza
+```mermaid
+graph TD
+    START(["START: What are you sourcing?"])
+
+    RS["Refurbished Smartphones"]
+    RS1["Volume less than 10/week\nSinar Mutiara Cell — entry package"]
+    RS2["Volume 10–50/week\nSinar Mutiara Cell + Toko Pusat Gadget"]
+    RS3["Volume 50+/week\nSMC VIP + ITC Roxy Mas Lt.2 multi-dealer"]
+
+    NS["New Smartphones"]
+    NS1["Authorized/warranty needed\nErafone · Samsung Store · Xiaomi Store"]
+    NS2["Competitive pricing\nITC Roxy Mas GF / ITC Cempaka Mas Lt.4"]
+
+    AB["Accessories — Branded\n(Anker/Ugreen/Baseus)"]
+    AB1["Volume less than 50 units\nMirage Indonesia — dropship/reseller"]
+    AB2["Volume 50+ units\nPT. Visindo Global — master dealer terms"]
+
+    AG["Accessories — Generic/White-Label"]
+    AG1["Local sourcing\nITC Roxy Mas Lt.4 or ITC Cempaka Mas Lt.4"]
+    AG2["Import sourcing\n1688.com / Yiwu Market via freight forwarder"]
+
+    LR["Laptops — Refurbished"]
+    LR1["Any volume\nSinar Mutiara Cell or Toko Pusat Gadget"]
+    LR2["Specific brand\nHarco Mangga Dua — brand-specific dealers"]
+
+    LN["Laptops — New"]
+    LN1["Any volume\nHarco Mangga Dua (Central PC · ASUS Store/MEGACOM)"]
+
+    CAM["Cameras / Drones"]
+    CAM1["Second-hand\nToko Pusat Gadget"]
+    CAM2["New\nMall Ambassador / Ratu Plaza"]
+
+    START --> RS & NS & AB & AG & LR & LN & CAM
+    RS --> RS1 & RS2 & RS3
+    NS --> NS1 & NS2
+    AB --> AB1 & AB2
+    AG --> AG1 & AG2
+    LR --> LR1 & LR2
+    LN --> LN1
+    CAM --> CAM1 & CAM2
 ```
 
 ### Supplier Diversification Strategy

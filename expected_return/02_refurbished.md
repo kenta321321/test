@@ -91,20 +91,10 @@ This margin is achievable because:
 
 **[Go]**
 
-```
-Minimum Viable Entry:   IDR 8,000,000
-  → 2 Samsung Galaxy A-series Grade B units sourced from
-    OLX, Facebook Marketplace, or local pawn shop buyout.
-  → Each unit: IDR ~2,000,000 COGS; sell at IDR ~3,200,000
-    (60% GM pre-costs). Turn in 30–45 days individually.
-  → Sufficient to test sourcing quality, photograph process,
-    listing cadence, and buyer trust-building at low capital risk.
-
-Optimal Entry:          IDR 15,000,000 – IDR 20,000,000
-  → Mixed 5–8 unit portfolio: Samsung A-series + Xiaomi + 1–2 iPhones.
-  → Diversifies brand exposure; allows testing different price segments.
-  → IDR 20M is the minimum for a meaningful iPhone allocation
-    (at least 2 units of iPhone 13/14 Grade B at IDR 3.5–4M each).
+```mermaid
+pie title Tier A — Capital Allocation (Minimum Viable: IDR 8,000,000)
+    "2 Samsung Galaxy A-series Grade B units" : 4000000
+    "Working Capital Reserve" : 4000000
 ```
 
 **Tier A Supplier Sources:**
@@ -129,24 +119,12 @@ Optimal Entry:          IDR 15,000,000 – IDR 20,000,000
 
 **[Go]**
 
-```
-Minimum Viable Entry:   IDR 80,000,000
-  → Enables a structured buy-inspect-grade-repair-resell pipeline.
-  → Access to batch purchasing from corporate trade-ins,
-    carrier returns, and enterprise device refresh cycles.
-  → Can absorb a minor repair cost (screen replacement ~IDR 200–500K)
-    to upgrade a Grade B/C unit to Grade A pricing.
-
-Optimal Entry:          IDR 150,000,000+
-  → 40–60 unit rolling inventory across 3 brands.
-  → Portfolio:
-      30 Samsung A-series @ IDR 2,000,000 = IDR 60,000,000
-      10 iPhone 13–14 Grade B @ IDR 4,000,000 = IDR 40,000,000
-      10 Xiaomi 13 series @ IDR 2,000,000 = IDR 20,000,000
-      TOTAL COGS: IDR 120,000,000
-  → Working capital reserve IDR 30,000,000 covers repair costs,
-    platform fees float, and buffer against slow-turning units.
-  → Use IDR 150,000,000 as representative Tier B capital.
+```mermaid
+pie title Tier B — Capital Allocation (Optimal: IDR 150,000,000)
+    "30 Samsung A-series @ IDR 2,000,000 each" : 60000000
+    "10 iPhone 13–14 Grade B @ IDR 4,000,000 each" : 40000000
+    "10 Xiaomi 13 series @ IDR 2,000,000 each" : 20000000
+    "Working Capital Reserve" : 30000000
 ```
 
 **Tier B Supplier Sources:**
@@ -645,66 +623,30 @@ Certified refurbished smartphones represent the **highest net margin per unit of
 
 ### Tier A: [Go]
 
-```
-Verdict:        GO
-
-Minimum entry: IDR 8,000,000 (2 Samsung A-series Grade B; test the sourcing workflow)
-Optimal entry: IDR 15,000,000 – IDR 20,000,000 (mixed 5–8 unit portfolio)
-
-Rationale:
-- Highest net margin of any hardware category at any capital tier.
-- IDR 20M base case: 327.2% ROI over 12 months at 60-day turn, 48% GM.
-- Start with Samsung Galaxy A-series: widest supply in Indonesia, easiest
-  to source at Grade B from OLX/Facebook, fastest turnover, lowest risk
-  of sourcing faults vs iPhone.
-- Add 1–2 iPhone 13 Grade B units in month 2 once sourcing workflow is
-  proven; iPhone units drive per-unit profit disproportionately.
-- Build a 30-day guarantee and documented grading policy from day 1 —
-  this is the trust layer that justifies the pricing premium over informal
-  Facebook listings and is the core competitive moat at Tier A.
-- BNPL (Akulaku) enables iPhone sales to buyers who cannot pay IDR 4–5M
-  upfront — this materially expands the addressable buyer pool.
-
-Risk: MEDIUM (max 35% capital loss = IDR 7M; risk is almost entirely
-     concentrated in sourcing quality; manageable with inspection discipline)
-
-Key success metric: Zero locked / blacklisted units in first 6 months.
-If this is maintained, the category returns are exceptional.
+```mermaid
+graph LR
+    V(["VERDICT: GO — Tier A Refurbished"])
+    E["Min: IDR 8M · Optimal: IDR 15–20M"]
+    R["Risk: MEDIUM — max 35% capital loss"]
+    K["Highest net margin of any hardware category
+ROI 327.2% at base case (12M, 48% GM)"]
+    V --> E & R & K
+    style V fill:#16a34a,color:#fff
 ```
 
 ---
 
 ### Tier B: [Go]
 
-```
-Verdict:        GO
-
-Minimum entry: IDR 80,000,000 (pipeline buy-grade-repair-resell; corporate batch access)
-Optimal entry: IDR 150,000,000 (40–60 unit rolling inventory; full 3-brand portfolio)
-
-Rationale:
-- Full refurbishment pipeline (buy-inspect-grade-repair-resell) at 40–60
-  unit scale achieves 12-month net returns of IDR 265–524M+ under
-  conservative-to-balanced execution.
-- Aggressive Tier B scenario: IDR 904M 12-month net profit — best
-  risk-adjusted hardware play available at the IDR 150M capital tier.
-- Japan/HK gray-market sourcing at this scale reduces iPhone COGS by
-  20–30%, transforming the blended GM from 42% (conservative domestic)
-  to 48–54% (optimised import mix).
-- In-house minor repair capability (screen replacement, battery swap at
-  IDR 150–500K per unit) allows Grade B units to be brought to Grade A
-  pricing — a skill-based margin enhancement unavailable to pure resellers.
-- Tokopedia Mall / Shopee Mall status becomes achievable at 6+ months of
-  operating history with high ratings — provides conversion rate improvement
-  and trust signal that allows gradual price premium expansion.
-- Year 2 at this scale: expand into laptop refurbishment (same sourcing
-  discipline; higher per-unit margin) or a physical presence in a
-  Tier 2 city (Surabaya, Medan, Bandung) for walk-in inspection sales.
-
-Risk: MEDIUM (max 35% capital loss = IDR 52.5M; mitigated by portfolio
-     diversification across 50 units and structured inspection pipeline)
-     Batch sourcing from Japan/HK adds currency risk — manageable with
-     IDR/USD monitoring discipline.
+```mermaid
+graph LR
+    V(["VERDICT: GO — Tier B Refurbished"])
+    E["Min: IDR 80M · Optimal: IDR 150M+"]
+    R["Risk: MEDIUM — max 35% capital loss"]
+    K["12M net: IDR 265M–904M
+Aggressive: best risk-adjusted hardware play"]
+    V --> E & R & K
+    style V fill:#16a34a,color:#fff
 ```
 
 ---

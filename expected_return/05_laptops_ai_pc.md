@@ -94,34 +94,26 @@ The laptop reseller market in Indonesia is more structured than accessories but 
 
 **[No-Go]**
 
-```
-Minimum Viable Laptop Inventory Assessment:
-
-  Minimum meaningful SKU mix:
-    2 AI Laptops   @ IDR 12,600,000 avg COGS = IDR 25,200,000
-    2 Gaming Laptops @ IDR 12,000,000 avg COGS = IDR 24,000,000
-    MINIMUM COGS REQUIRED: IDR 49,200,000 for 4 units
-
-  To have 4–6 SKU mix with adequate model coverage:
-    3 AI Laptops   @ IDR 12,600,000 avg COGS = IDR 37,800,000
-    3 Gaming Laptops @ IDR 12,000,000 avg COGS = IDR 36,000,000
-    Working capital reserve (fees, packaging float) = IDR 8,000,000
-    OPTIMAL MINIMUM COGS: IDR 73,800,000 + reserve = IDR 81,800,000
-
-  This exceeds the IDR 80M Tier A ceiling.
-
-  Concentration risk analysis:
-    If entire IDR 70M capital is deployed into 5–6 laptop units and
-    one unit goes unsold for 90+ days or is returned damaged:
-      → Loss on 1 unit = IDR 12,000,000–14,000,000 (17–20% of capital)
-      → No liquidity buffer to restock or absorb platform fee float
-      → No SKU diversity; single model obsolescence risk is catastrophic
-
-  Conclusion: Sub-IDR 80M capital cannot achieve meaningful SKU diversity
-  in the AI/gaming laptop category without concentrating all capital in
-  1–2 high-value units — an unacceptable downside profile.
-  No path to break-even under conservative assumptions within 12 months
-  without a SKU mix that is not achievable at this capital level.
+```mermaid
+graph TD
+    Q["Why Tier A is Insufficient for Laptops"]
+    A["Minimum meaningful SKU mix (4 units)
+2 AI Laptops × IDR 12,600,000 = IDR 25,200,000
+2 Gaming Laptops × IDR 12,000,000 = IDR 24,000,000
+Minimum COGS: IDR 49,200,000"]
+    B["Optimal 4–6 SKU mix (6 units)
+3 AI Laptops = IDR 37,800,000
+3 Gaming Laptops = IDR 36,000,000
+Working capital = IDR 8,000,000
+Total: IDR 81,800,000"]
+    C["Exceeds IDR 80M Tier A ceiling"]
+    D["Concentration Risk: 1 unsold unit
+= IDR 12–14M loss = 17–20% of capital
+No liquidity buffer; no SKU diversity"]
+    VERDICT["CONCLUSION: No viable path to break-even
+at Tier A capital for AI/Gaming laptops"]
+    Q --> A --> B --> C --> D --> VERDICT
+    style VERDICT fill:#dc2626,color:#fff
 ```
 
 **Tier A Verdict:** [No-Go] — minimum entry capital for meaningful laptop inventory exceeds IDR 80M ceiling. Tier A operators seeking laptop exposure should consider capital accumulation to IDR 150M+ before entering this category.
@@ -132,23 +124,11 @@ Minimum Viable Laptop Inventory Assessment:
 
 **[Conditional — see Section 10]**
 
-```
-Minimum Viable Entry:   IDR 150,000,000
-  → ~12 units across AI + Gaming sub-segments
-  → Example mix:
-      6 AI Laptops (Copilot+): avg COGS IDR 12,600,000 = IDR 75,600,000
-      6 Gaming Laptops:        avg COGS IDR 12,000,000 = IDR 72,000,000
-      Total COGS:                                        IDR 147,600,000
-      Working capital reserve:                           IDR  2,400,000
-  → 4–6 distinct SKUs covering both sub-segments
-  → Sufficient for Shopee/Tokopedia listings + WhatsApp B2B pipeline
-
-Optimal Entry:          IDR 250,000,000 – IDR 400,000,000
-  → 20–33 units; multiple SKU variants per sub-segment
-  → At IDR 250M: enables corporate B2B pipeline (min 5-unit B2B order
-    capacity) alongside consumer channel
-  → At IDR 400M: diversified across 4 AI + 4 Gaming SKUs with buffer
-    for model refresh cycles (absorb 2–3 slow units without cashflow stress)
+```mermaid
+pie title Tier B — Capital Allocation (Minimum Viable: IDR 150,000,000)
+    "6 AI Laptops (Copilot+) @ IDR 12,600,000 each" : 75600000
+    "6 Gaming Laptops @ IDR 12,000,000 each" : 72000000
+    "Working Capital Reserve" : 2400000
 ```
 
 **Tier B Supplier Sources:**
@@ -607,82 +587,34 @@ AI laptops and gaming laptops are a structurally viable reseller category in Ind
 
 ### Tier A: [No-Go]
 
-```
-Verdict:        NO-GO
-
-Minimum viable laptop inventory requires IDR 30M–100M+ in COGS alone
-to achieve a meaningful 4–6 SKU mix across AI and Gaming sub-segments.
-This exceeds the IDR 80M Tier A capital ceiling, leaving no working
-capital reserve and concentrating all capital in 1–2 high-value units.
-
-Catastrophic downside risk at 1–2 unit concentration:
-  → Single unit unsold at 90+ days + forced price cut: potential
-    IDR 2,000,000–4,000,000 loss per unit (16–33% of a IDR 12M COGS unit
-    after markdown), which represents 5–10%+ of entire Tier A capital.
-  → No path to break-even at 90-day turn without meaningful SKU
-    diversity to sustain monthly unit sales.
-  → No working capital reserve to absorb platform fees, BNPL float,
-    or an unexpected return during the first inventory cycle.
-
-Tier A operators seeking laptop-category exposure:
-  → Accumulate to IDR 150M+ before entering.
-  → Consider certified refurbished laptops (separate category) as an
-    alternative at Tier A — lower per-unit COGS, faster turn.
-  → Or allocate to accessories/refurbished smartphones at Tier A
-    and graduate to laptops at Tier B.
-
-Risk: UNACCEPTABLE at Tier A
+```mermaid
+graph LR
+    V(["VERDICT: NO-GO — Tier A Laptops"])
+    E["Min viable requires IDR 30M–100M+ COGS alone
+Exceeds IDR 80M Tier A ceiling"]
+    R["Risk: UNACCEPTABLE at Tier A
+Concentration in 1–2 units is catastrophic"]
+    K["Alternative: Accumulate to IDR 150M+
+or try refurbished laptops / accessories first"]
+    V --> E & R & K
+    style V fill:#dc2626,color:#fff
 ```
 
 ---
 
 ### Tier B: [Cond]
 
-```
-Verdict:        CONDITIONAL GO
-
-Viable for Balanced and Aggressive risk profiles only.
-Conservative/Tier B (R/R 0.79:1) does not produce acceptable
-risk-adjusted returns and is not recommended.
-
-Minimum entry (Conditional): IDR 150,000,000
-  → 12 units minimum across AI + Gaming sub-segments (4–6 SKUs)
-  → Requires B2B WhatsApp pipeline as a supplementary channel
-    from month 1 — pure consumer marketplace at 90-day turn is
-    insufficient to reach break-even within 12 months
-
-Optimal entry (Balanced): IDR 250,000,000
-  → ~20 units; 5 SKUs; 60-day target turn
-  → 12-month net IDR 168,432,000; ROI 67.4%; R/R 1.50:1
-  → Positive from month 1; break-even month 17.8 (requires patience)
-  → B2B enterprise orders (HP EliteBook AI, ThinkPad AI) as quarterly
-    top-up revenue; improves actual ROI above model assumption
-
-Optimal entry (Aggressive): IDR 400,000,000
-  → ~33 units; 5 SKUs; 45-day turn
-  → 12-month net IDR 428,196,000; ROI 107.0%; R/R 2.38:1
-  → Break-even month 11.2; >100% ROI at 12 months
-  → Requires active B2B SME pipeline contributing 30–40% of revenue
-    and strict 45-day inventory turn discipline
-
-Key conditions for Tier B viability:
-  1. Authorised distributor relationship for at least one brand
-     (warranty coverage is the core competitive differentiator vs
-     gray-market operators)
-  2. B2B WhatsApp pipeline operational by month 1
-     (corporate buyers improve turn velocity meaningfully)
-  3. 45-day hard inventory rule: any unsold unit at day 40 gets
-     reduced 3–5% to maintain turn targets
-  4. BNPL prominently activated (60% adoption is the model assumption;
-     failure to implement BNPL reduces effective addressable buyers
-     significantly on IDR 10M+ purchases)
-  5. GPU generation monitoring: maintain a standing alert on NVIDIA
-     and AMD roadmap announcements; reduce gaming laptop inventory
-     exposure 4–6 weeks before anticipated new-gen availability
-
-Risk: MEDIUM-HIGH (max 45% capital loss = IDR 67.5M–180M depending on tier;
-     mitigated by SKU diversification, authorised sourcing, and strict turn
-     discipline; catastrophic scenarios are preventable with operational care)
+```mermaid
+graph LR
+    V(["VERDICT: CONDITIONAL GO — Tier B Laptops"])
+    E["Min: IDR 150M · Optimal Balanced: IDR 250M · Optimal Aggressive: IDR 400M"]
+    R["Risk: MEDIUM-HIGH — max 45% capital loss"]
+    K["Balanced IDR 250M: ROI 67.4% · R/R 1.50:1
+Aggressive IDR 400M: ROI 107.0% · R/R 2.38:1"]
+    COND["Conditions: Authorised distributor, B2B pipeline
+45-day turn discipline, BNPL enabled, GPU roadmap monitoring"]
+    V --> E & R & K & COND
+    style V fill:#d97706,color:#fff
 ```
 
 ---

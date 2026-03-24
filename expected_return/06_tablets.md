@@ -78,21 +78,10 @@ Tablets sell materially better with keyboard/case/stylus bundles. A bundled list
 
 **[Cond]** — Tier A is viable for budget and mid-range segment only. Premium iPad positioning is out of reach at this capital level: a single iPad Air (COGS ~IDR 6,300,000–7,000,000) would consume the majority of a IDR 25M capital base with only 3–4 units, making inventory diversification and bundle accessory stocking impossible. Tier A resellers should focus on Samsung Galaxy Tab A series, Xiaomi Pad 6, Realme Pad, and Lenovo Tab.
 
-```
-Minimum Viable Entry:   IDR 25,000,000 (Scenario 1 — Conservative)
-  → 3 Samsung Galaxy Tab A9 units (bundled avg COGS IDR 6,960,000 each)
-    = IDR 20,880,000 COGS deployed
-  → Working capital reserve: IDR 4,120,000
-  → Budget/mid-range segment only at this capital level
-  → Bundle each unit: generic keyboard case + stylus + screen protector
-    sourced from Tokopedia Grosir at IDR 550,000–800,000 accessory COGS
-
-Optimal Entry:          IDR 40,000,000 – IDR 65,000,000
-  → 5–9 units across 2–3 SKUs (Samsung Tab A, Xiaomi Pad 6, Realme Pad)
-  → Enables multi-SKU diversification; reduces single-model risk
-  → Bundle accessory stock (keyboard cases, stylus, screen protectors)
-    included in working capital float
-  → IDR 65M allows aggressive positioning with 9 units and faster turn
+```mermaid
+pie title Tier A — Capital Allocation (Minimum Viable: IDR 25,000,000)
+    "3 Samsung Galaxy Tab A9 bundled @ IDR 6,960,000 each" : 20880000
+    "Working Capital Reserve" : 4120000
 ```
 
 **Tier A Minimum SKU Requirement:** 3–4 SKUs minimum
@@ -118,22 +107,10 @@ Optimal Entry:          IDR 40,000,000 – IDR 65,000,000
 
 **[Cond]** — Tier B enables premium positioning including Samsung Galaxy Tab S and, with authorised or gray-market discipline, iPad. At IDR 100M+, a reseller can hold 14+ bundled units, diversify across premium and mid-range SKUs, and fund the accessory bundle stock that drives average order value to IDR 8M+.
 
-```
-Minimum Viable Entry:   IDR 100,000,000 (Scenario 4 — Conservative)
-  → 14 bundled tablet units at avg COGS IDR 6,960,000 each
-    = IDR 97,440,000 COGS deployed
-  → Working capital reserve: IDR 2,560,000
-  → Caution: very thin working capital reserve at IDR 100M conservative
-    entry; see anchor calculation note in Scenario 4 below
-
-Optimal Entry:          IDR 160,000,000 – IDR 280,000,000
-  → 23–42 units across premium, mid-range, and budget segments
-  → Samsung Galaxy Tab S9 + Tab A9 + Xiaomi Pad 6 mix
-  → iPad allocation viable at IDR 160M+ via Samsung authorised
-    distributor relationships for Tab S-series and gray-market iPad
-    sourcing with disciplined IMEI/warranty documentation
-  → Full bundle SKU stock: keyboard cases, Apple Pencil alternatives,
-    stylus pens, Logitech/Belkin keyboard folios, screen protectors
+```mermaid
+pie title Tier B — Capital Allocation (Minimum Viable: IDR 100,000,000)
+    "14 bundled tablet units @ IDR 6,960,000 each" : 97440000
+    "Working Capital Reserve" : 2560000
 ```
 
 **Tier B Minimum SKU Requirement:** 5–8 SKUs
@@ -701,104 +678,34 @@ The bundle strategy is the single differentiating factor that makes the category
 
 ### Tier A: [Cond]
 
-```
-Verdict:        CONDITIONAL
-
-Segment focus:  Budget and mid-range tablets ONLY.
-                Premium iPad is out of reach at Tier A capital.
-
-Minimum entry:  IDR 25,000,000 (3 units Conservative; not recommended
-                as primary strategy — marginal returns)
-Optimal entry:  IDR 65,000,000 (Aggressive; 9 units; 45-day turn)
-
-Conditions for viability:
-  1. Bundle strategy executed on every unit — never list standalone tablet
-  2. Budget/mid-range segment only: Samsung Tab A9, Xiaomi Pad 6,
-     Realme Pad, Lenovo Tab M/P series
-  3. TikTok Shop active with demo content driving 45-day sell-through
-  4. BNPL enabled on all listings above IDR 3,000,000
-  5. WhatsApp B2B outreach to at least 3–5 local tutoring centres
-     or private schools each month
-  6. COD disabled; Shopee/Tokopedia escrow only for all units
-
-Key figures at optimal entry (Aggressive/Tier A):
-  Monthly Net Profit:      IDR 4,086,000
-  12-Month Cumulative Net: IDR 49,032,000
-  ROI at 12M:              75.4%
-  R/R Ratio:               2.16 : 1
-  Break-even:              15.9 months
-
-Risk: MEDIUM-HIGH for budget segment (Temu competition, spec
-      misrepresentation). MEDIUM for mid-range (Samsung/Xiaomi
-      brand protection; bundle differentiation holds).
-
-Recommendation: Tablets at Tier A are best operated as a secondary
-  category alongside a primary accessories or refurbished phone business.
-  Do not deploy Tier A capital into tablets as a sole income source.
-  If deploying Tier A tablet capital, target the Aggressive scenario
-  (IDR 65M, 9 units, 45-day turn) — Conservative and Balanced R/R
-  ratios are insufficient to justify the capital risk.
+```mermaid
+graph LR
+    V(["VERDICT: CONDITIONAL — Tier A Tablets"])
+    E["Min: IDR 25M · Optimal: IDR 65M Aggressive (9 units)"]
+    R["Risk: MEDIUM-HIGH — max 35% capital loss"]
+    K["Budget/mid-range only · Bundle strategy required
+ROI 75.4% · R/R 2.16:1 at Aggressive Tier A"]
+    COND["Best as secondary category alongside
+accessories or refurbished phones"]
+    V --> E & R & K & COND
+    style V fill:#d97706,color:#fff
 ```
 
 ---
 
 ### Tier B: [Cond]
 
-```
-Verdict:        CONDITIONAL
-
-Segment focus:  Mid-range and premium viable. iPad inclusion requires
-                gray-market discipline or authorised distributor access.
-                Budget segment not recommended at Tier B capital scale
-                (Temu competition makes budget tablets structurally
-                unviable as a primary SKU at this level).
-
-Minimum entry:  IDR 100,000,000 (Conservative; not recommended —
-                sub-1:1 R/R, near-zero working capital reserve)
-Optimal entry:  IDR 160,000,000 – IDR 280,000,000 (Balanced to Aggressive)
-
-Conditions for viability:
-  1. Balanced scenario minimum: 60-day turn; 15% blended GM; 23 units
-  2. Bundle strategy on every unit — keyboard case + stylus + screen
-     protector bundled at point of listing; not as an afterthought
-  3. iPad allocation (gray-market or authorised) in portfolio to push
-     blended GM; restrict to 25–35% of total inventory
-  4. B2B sales pipeline: schools, tutoring centres, SMEs, corporate
-     clients — target 20–30% of revenue from direct (fee-free) B2B
-  5. BNPL enabled; present installment pricing in all listings
-  6. TikTok content series consistent (3+ videos/week at Aggressive tier)
-
-Key figures at optimal entry scenarios:
-  Balanced/Tier B:
-    Monthly Net Profit:      IDR 6,451,000
-    12-Month Cumulative Net: IDR 77,412,000
-    ROI at 12M:              48.4%
-    R/R Ratio:               1.38 : 1
-    Break-even:              24.8 months
-
-  Aggressive/Tier B:
-    Monthly Net Profit:      IDR 19,068,000
-    12-Month Cumulative Net: IDR 228,816,000
-    ROI at 12M:              81.7%
-    R/R Ratio:               2.33 : 1
-    Break-even:              14.7 months
-
-Risk: MEDIUM-HIGH (gray-market iPad sourcing risk; model obsolescence;
-      Temu budget segment threat; near-zero working capital reserve
-      at full COGS deployment — operational fragility).
-
-Warning on Conservative/Tier B: R/R 0.67:1 and 50-month break-even
-  make the Conservative/Tier B scenario unviable as a capital deployment.
-  Do not enter Tier B tablets at 13% GM and 90-day turn — the returns
-  do not justify the capital at risk. Entry at Tier B requires committing
-  to Balanced execution minimum.
-
-Recommendation: Tablets at Tier B are viable as a supplementary
-  category for a seller already generating strong returns from accessories
-  or refurbished smartphones. Aggressive/Tier B with bundle premium and
-  B2B channel is the only scenario that approaches a compelling
-  standalone return (2.33:1 R/R; 81.7% ROI). All other tablet scenarios
-  at Tier B are secondary-income plays, not primary capital deployments.
+```mermaid
+graph LR
+    V(["VERDICT: CONDITIONAL — Tier B Tablets"])
+    E["Min: IDR 100M · Optimal: IDR 160–280M"]
+    R["Risk: MEDIUM-HIGH — max 35% capital loss"]
+    K["Aggressive IDR 280M: ROI 81.7% · R/R 2.33:1
+Balanced IDR 160M: ROI 48.4% · R/R 1.38:1"]
+    COND["Requires: Bundle strategy, B2B pipeline
+iPad gray-market discipline, 60-day turn minimum"]
+    V --> E & R & K & COND
+    style V fill:#d97706,color:#fff
 ```
 
 ---

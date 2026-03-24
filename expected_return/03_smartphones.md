@@ -96,33 +96,26 @@ Despite this, the category remains viable for resellers who focus on **specific 
 
 **[Cond]**
 
-```
-Minimum Viable Entry:   IDR 20,000,000
-  → 5 units of entry mid-range (Xiaomi Redmi Note 13 Pro,
-    Samsung A35) at avg COGS IDR 3,500,000 each = IDR 17,500,000
-  → Working capital reserve (platform fee float,
-    packaging, returns buffer)     = IDR 2,500,000
-
-  At this level, monthly net profit is approximately IDR 146,000
-  on conservative execution (13% GM, 90-day turn). This is not
-  viable as a standalone income — Tier A Conservative is a
-  learning entry only. Break-even exceeds 100 months.
-
-Viable Tier A Entry:    IDR 35,000,000 – IDR 60,000,000
-  → IDR 35M: 6 units balanced mix (A35 + A55 + POCO X6 Pro)
-    at avg COGS IDR 5,000,000 = IDR 30,000,000 deployed.
-    Net ~IDR 720,000/month on 15% GM, 60-day turn.
-    Break-even ~49 months — still marginal.
-  → IDR 60M: 9 units upper-mid push (S23 FE / iPhone 14)
-    at avg COGS IDR 6,000,000 = IDR 54,000,000 deployed.
-    Net ~IDR 2,437,000/month on 17% GM, 45-day turn.
-    Break-even ~25 months — acceptable for aggressive profile
-    only if high-velocity models are selected correctly.
-
-Tier A is viable only with conditions: fast-turning models,
-Balanced or Aggressive execution, and SKU selection discipline
-(avoid slow-moving models; focus on models with platform
-flash-sale history). Conservative Tier A is a No-Go on margin.
+```mermaid
+graph TD
+    MIN["TIER A MINIMUM VIABLE ENTRY: IDR 20,000,000
+5 units mid-range at avg COGS IDR 3,500,000"]
+    V1["Conservative IDR 20M
+13% GM, 90-day turn
+ROI 8.8% — NOT VIABLE"]
+    V2["Balanced IDR 35M
+15% GM, 60-day turn
+ROI 24.7% — Marginal"]
+    V3["Aggressive IDR 60M
+17% GM, 45-day turn
+ROI 48.7% — Viable"]
+    OPT["VIABLE TIER A ENTRY: IDR 35M – IDR 60M
+Fast-turning models only: Samsung A35/A55, POCO X6 Pro"]
+    MIN --> V1 & V2 & V3
+    MIN --> OPT
+    style V1 fill:#dc2626,color:#fff
+    style V3 fill:#16a34a,color:#fff
+    style V2 fill:#d97706,color:#fff
 ```
 
 **Tier A Supplier Sources:**
@@ -146,34 +139,26 @@ flash-sale history). Conservative Tier A is a No-Go on margin.
 
 **[Go]**
 
-```
-Minimum Viable Entry:   IDR 120,000,000
-  → 25 units at avg COGS IDR 4,000,000 = IDR 100,000,000 deployed.
-  → Working capital reserve                 = IDR 20,000,000
-  → Enables multi-SKU range across 3 sub-tiers; platform
-    flash-sale slot applications (Shopee requires minimum 10
-    units per SKU in stock for flash-sale consideration).
-  → At 13% GM conservative, net ~IDR 873,000/month.
-    Break-even still ~138 months at conservative.
-    Tier B Conservative requires discipline to recognise:
-    new smartphones at 13% GM need either volume (many units
-    at Tier B scale) or channel optimisation to be viable.
-
-Optimal Entry:          IDR 200,000,000 – IDR 350,000,000
-  → IDR 200M balanced: 32 units across entry/mid/upper mix.
-    Net ~IDR 3,840,000/month; break-even ~52 months.
-    Still marginal — new smartphones are a thin-margin play
-    even at Tier B scale.
-  → IDR 350M aggressive: 48 units weighted to upper-mid tier.
-    Net ~IDR 13,560,000/month; break-even ~26 months.
-    ROI 46.5% at 12 months.
-    This is the minimum Tier B scale for meaningful returns.
-
-Key Tier B advantage: Flash-sale slot access, Tokopedia Mall /
-Shopee Mall application eligibility (requires 3+ months operating
-history, 4.8+ rating, 100+ transactions), brand co-promotions,
-and access to direct distributor pricing at 1–2% lower COGS than
-Tier A wholesale.
+```mermaid
+graph TD
+    MIN["TIER B MINIMUM VIABLE ENTRY: IDR 120,000,000
+25 units at avg COGS IDR 4,000,000"]
+    V4["Conservative IDR 120M
+13% GM, 90-day turn
+ROI 8.7% — NOT RECOMMENDED"]
+    V5["Balanced IDR 200M
+15% GM, 60-day turn
+ROI 23.0% — Marginal"]
+    V6["Aggressive IDR 350M
+17% GM, 45-day turn
+ROI 46.5% — Primary Go Profile"]
+    OPT["OPTIMAL ENTRY: IDR 200M – IDR 350M
+Flash-sale access, Mall eligibility, distributor pricing"]
+    MIN --> V4 & V5 & V6
+    MIN --> OPT
+    style V4 fill:#dc2626,color:#fff
+    style V6 fill:#16a34a,color:#fff
+    style V5 fill:#d97706,color:#fff
 ```
 
 **Tier B Supplier Sources:**
@@ -751,96 +736,32 @@ New mid-range smartphones are the most competitive and lowest-margin hardware ca
 
 ### Tier A: [Cond]
 
-```
-Verdict:        CONDITIONAL
-
-Viable sub-profiles within Tier A:
-  → Aggressive only (Scenario 3: IDR 60M, 17% GM, 45-day turn)
-    12M ROI: 48.7%  |  R/R: 1.22:1  |  Break-even: ~25 months
-  → Balanced (Scenario 2: IDR 35M, 15% GM, 60-day turn)
-    12M ROI: 24.7%  |  R/R: 0.62:1  |  Marginal; proceed only
-    with confirmed flash-sale slot access from month 3
-
-NOT viable within Tier A:
-  → Conservative (Scenario 1: IDR 20M, 13% GM, 90-day turn)
-    12M ROI: 8.8%   |  R/R: 0.22:1  |  Break-even: 137 months.
-    Do not proceed at this profile.
-
-Conditions for Tier A go-ahead:
-  1. Seller has an existing Shopee or Tokopedia account with
-     ≥4.8 star rating and ≥50 prior transactions in any
-     electronics sub-category — cold-start in this category
-     is very difficult given price competition with brand stores.
-  2. BNPL (Akulaku or Kredivo) merchant activation is confirmed
-     before inventory is purchased — this is table stakes for
-     selling any unit above IDR 5M.
-  3. A flash-sale slot application is submitted within the first
-     week; approval timeline accepted as 7–14 days; first sale
-     cycle planned around flash-sale launch.
-  4. SKU selection is limited to fast-turning models with
-     confirmed platform search volume: Samsung A35, Samsung A55,
-     Xiaomi Redmi Note 13 Pro, POCO X6 Pro. Avoid slow-moving
-     or obsolescence-risk models.
-  5. Exit rule: if any unit exceeds 75 days in inventory without
-     selling, liquidate immediately (even at cost) rather than
-     holding through model obsolescence.
-
-Risk: HIGH (max 40% capital loss = IDR 8M–24M; primarily
-     driven by model obsolescence and grey market pricing
-     compression; partially mitigated by SKU discipline and
-     fast liquidation exit rule)
-
-Key success metric: Average inventory age below 45 days across
-all units held at any point in the 12-month period.
+```mermaid
+graph LR
+    V(["VERDICT: CONDITIONAL — Tier A Smartphones"])
+    E["Aggressive only: IDR 60M, 17% GM, 45-day turn
+ROI 48.7% · R/R 1.22:1 · Break-even 25M"]
+    R["Risk: HIGH — max 40% capital loss"]
+    K["Requires: 4.8+ rating, BNPL enabled, flash-sale slot
+SKU: Samsung A35/A55, Xiaomi Note 13 Pro, POCO X6 Pro"]
+    V --> E & R & K
+    style V fill:#d97706,color:#fff
 ```
 
 ---
 
 ### Tier B: [Go]
 
-```
-Verdict:        GO
-
-Viable sub-profiles within Tier B:
-  → Aggressive (Scenario 6: IDR 350M, 17% GM, 45-day turn)
-    12M ROI: 46.5%  |  R/R: 1.16:1  |  Break-even: ~26 months
-    This is the primary Go profile for Tier B.
-  → Balanced (Scenario 5: IDR 200M, 15% GM, 60-day turn)
-    12M ROI: 23.0%  |  R/R: 0.58:1  |  Acceptable for
-    infrastructure-building phase (Mall status, distributor
-    relationships); not the primary return driver.
-
-NOT recommended within Tier B:
-  → Conservative (Scenario 4: IDR 120M, 13% GM, 90-day turn)
-    12M ROI: 8.7%   |  R/R: 0.22:1  |  Same structural problem
-    as Tier A Conservative; scale does not resolve thin-margin
-    problem without faster turn or higher-margin SKU mix.
-    Redirect capital to refurbished smartphones if conservative
-    risk profile is required.
-
-Rationale for Tier B Go verdict:
-  - At IDR 350M Aggressive scale, 32 units/month velocity and
-    Mall status create a defensible competitive position vs.
-    individual smaller sellers. Not competitive with brand
-    official stores — complementary to them (different buyer
-    segment, faster shipping from local warehouse, bundle value).
-  - Flash-sale slot access at Tier B with 6–8 SKUs and 5+ units
-    per SKU enables recurring promotional cycles that compress
-    effective inventory age to 30–40 days on flash-sale weeks.
-  - Brand distributor direct relationships at this purchase
-    volume unlock 1–2% additional COGS discount, improving
-    effective GM toward 18–19% on top-selling SKUs.
-  - Year 2 optionality: a seller operating at IDR 350M for 12
-    months with Mall status and distributor relationships is
-    positioned to expand into authorised dealer agreements,
-    enterprise B2B device procurement (corporate orders of
-    20–50 units at a time), or pivot working capital into
-    refurbished inventory at higher margins.
-
-Risk: MEDIUM-HIGH (max 40% capital loss = IDR 140M; mitigated
-     by 48-unit portfolio diversification, flash-sale
-     liquidation mechanism, and direct distributor relationship
-     enabling end-of-cycle pricing adjustments)
+```mermaid
+graph LR
+    V(["VERDICT: GO — Tier B Smartphones"])
+    E["Aggressive: IDR 350M, 17% GM, 45-day turn
+ROI 46.5% · R/R 1.16:1 · Break-even 26M"]
+    R["Risk: MEDIUM-HIGH — max 40% capital loss"]
+    K["Mall status + distributor pricing + flash-sale cycles
+32 units/month velocity at scale"]
+    V --> E & R & K
+    style V fill:#16a34a,color:#fff
 ```
 
 ---
